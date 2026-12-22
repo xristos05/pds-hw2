@@ -16,8 +16,7 @@ static int cmp(const void *a, const void *b) {
   return (x > y) - (x < y);
 }
 
-int64_t check_knn(MPI_Comm comm, int64_t n, int64_t d, int k,
-                  const double *X, const double *D, const int64_t *J) {
+int64_t check_knn(MPI_Comm comm, int64_t n, int64_t d, const double *X, const kbest *L) {
   int rank, p;
   MPI_Comm_rank(comm, &rank);
   MPI_Comm_size(comm, &p);
@@ -30,36 +29,30 @@ int64_t check_knn(MPI_Comm comm, int64_t n, int64_t d, int k,
     cnt[r] = (int)block_size(n, r, p);
     off[r] = (int)block_first(n, r, p);
   }
-  MPI_Datatype point;
-  MPI_Type_contiguous((int)d, MPI_DOUBLE, &point);
-  MPI_Type_commit(&point);
-  MPI_Allgatherv(X, (int)m, point, all, cnt, off, point, comm);
-  MPI_Type_free(&point);
+  MPI_Allgatherv(X, (int)m, point_type(d), all, cnt, off, point_type(d), comm);
 
   int64_t bad = 0;
   for (int64_t i = 0; i < m; i++) {
-    const double *x = X + i * d, *Di = D + i * k;
-    const int64_t *Ji = J + i * k;
+    const double *x = X + i * d, *Di = L[i].d;
+    const int64_t *Ji = L[i].j;
     for (int64_t j = 0; j < n; j++) e[j] = j == first + i ? INFINITY : dist2(d, x, all + j * d);
 
-    /* each neighbor: a valid point, not itself, not twice, at that distance */
+    /* each neighbor: a valid point, not itself, not twice, in order */
     int ok = 1;
-    for (int j = 0; j < k && ok; j++) {
+    for (int j = 0; j < KN && ok; j++) {
       if (Ji[j] < 0 || Ji[j] >= n || Ji[j] == first + i) { ok = 0; break; }
       for (int l = 0; l < j; l++) if (Ji[l] == Ji[j]) ok = 0;
       if (j && Di[j] < Di[j - 1]) ok = 0;
     }
     /* the right distances: any choice among equal ones is correct. The error
      * of the BLAS formula is relative to the norms, not to the distance. */
-    double xx = dist2(d, x, all + (first + i) * d);  /* 0, unless points are misplaced */
-    if (xx != 0) ok = 0;
     if (ok) {
       double norm = 0;
       for (int64_t t = 0; t < d; t++) norm += x[t] * x[t];
-      double actual[k];
-      for (int j = 0; j < k; j++) actual[j] = e[Ji[j]];
+      double actual[KN];
+      for (int j = 0; j < KN; j++) actual[j] = e[Ji[j]];
       qsort(e, n, sizeof(double), cmp);
-      for (int j = 0; j < k; j++) {
+      for (int j = 0; j < KN; j++) {
         double tol = 1e-12 * (norm + e[j] + 1);
         if (fabs(Di[j] - e[j]) > tol || fabs(actual[j] - e[j]) > tol) ok = 0;
       }

@@ -11,8 +11,8 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-void part1(MPI_Comm comm, run_mode mode, int64_t n, int64_t d, int k,
-           const double *X, double *D, int64_t *J, timing *t) {
+void part1(MPI_Comm comm, run_mode mode, int64_t n, int64_t d, const double *X,
+           kbest *L, timing *t) {
   int rank, p;
   MPI_Comm_rank(comm, &rank);
   MPI_Comm_size(comm, &p);
@@ -25,14 +25,10 @@ void part1(MPI_Comm comm, run_mode mode, int64_t n, int64_t d, int k,
   if (!buf[0] || !buf[1] || !x2 || !y2) {
     fprintf(stderr, "part1: out of memory\n"); MPI_Abort(comm, 3);
   }
+  MPI_Datatype point = point_type(d);
 
-  /* One point = one MPI element, so counts stay far below the int limit. */
-  MPI_Datatype point;
-  MPI_Type_contiguous((int)d, MPI_DOUBLE, &point);
-  MPI_Type_commit(&point);
-
-  t->compute = t->comm = 0;
-  lists_init(m, k, D, J);
+  t->compute = t->comm = t->final = 0;
+  lists_init(m, L);
   norms2(m, d, X, x2);
 
   const double *cur = X;                      /* step 0: our own block, no copy */
@@ -55,7 +51,7 @@ void part1(MPI_Comm comm, run_mode mode, int64_t n, int64_t d, int k,
     double t1 = MPI_Wtime();
     if (mode != MODE_COMM) {
       norms2(mc, d, cur, y2);
-      knn_update(d, k, m, X, x2, first, mc, cur, y2, block_first(n, owner, p), D, J);
+      knn_pairs(d, m, X, x2, first, L, mc, cur, y2, block_first(n, owner, p), NULL);
     }
 
     /* 3. Wait: the part of the communication that we did not hide. */
@@ -71,7 +67,5 @@ void part1(MPI_Comm comm, run_mode mode, int64_t n, int64_t d, int k,
     t->comm += (t1 - t0) + (t3 - t2);
     cur = next;
   }
-
-  MPI_Type_free(&point);
   free(buf[0]); free(buf[1]); free(x2); free(y2);
 }

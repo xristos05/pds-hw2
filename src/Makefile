@@ -15,7 +15,7 @@ LDLIBS += -lhdf5
 ARCH    = -mavx2 -mfma
 endif
 
-SRC = main.c kernel.c part1.c check.c ../starter/knnio.c
+SRC = main.c kernel.c part1.c part2.c part3.c check.c ../starter/knnio.c
 
 knn: $(SRC) knn.h ../starter/knnio.h
 	$(CC) $(CFLAGS) -o $@ $(SRC) $(LDLIBS)
@@ -23,10 +23,10 @@ knn: $(SRC) knn.h ../starter/knnio.h
 # odd and even p, p = 1, and n that p does not divide
 test: export OMPI_MCA_rmaps_base_oversubscribe = 1
 test: knn
-	@set -e; for p in 1 2 3 4 5 8; do for n in 97 1000 4001; do \
-	  for mode in overlap blocking; do \
-	    echo "== p=$$p n=$$n $$mode"; \
-	    mpiexec -n $$p ./knn personal 1 -n $$n --mode $$mode --check | grep "check: OK p=$$p "; \
+	@set -e; for p in 1 2 3 4 5 6 8; do for n in 97 1000 4001; do \
+	  for run in "1 --mode overlap" "1 --mode blocking" 2 3; do \
+	    echo "== p=$$p n=$$n part $$run"; \
+	    mpiexec -n $$p ./knn personal $$run -n $$n --check | grep "check: OK p=$$p "; \
 	  done; done; done; echo "all tests passed"
 
 clean:

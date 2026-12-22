@@ -12,14 +12,13 @@
 #include <string.h>
 
 #define AEM 11373
-#define K 10
 #define DATA_DIR "/mnt/apps/share/pds-data/"
 
 static void die(int rank, const char *msg) {
   if (!rank) fprintf(stderr,
       "%s\nusage: knn personal|mnist|sift1m|gist1m|file.mat PART [options]\n"
       "  -n N                            personal only: use the first N points\n"
-      "  --mode overlap|blocking|comm    default: overlap\n"
+      "  --mode overlap|blocking|comm    part 1 only; default: overlap\n"
       "  --check                         compare with a double loop (n <= 20000)\n"
       "  -o file.mat                     write idx and dist\n", msg);
   MPI_Barrier(MPI_COMM_WORLD);
@@ -37,24 +36,31 @@ static double peak_mb(void) {
 }
 
 /* Process 0 gathers the answers of all n points and writes the file. */
-static int gather_and_write(const char *file, int64_t n, int rank, int p,
-                            const double *D, const int64_t *J) {
+static int gather_and_write(const char *file, int64_t n, int rank, int p, const kbest *L) {
   int64_t m = block_size(n, rank, p);
+  double *D = malloc(sizeof(double) * m * KN);
+  int64_t *J = malloc(sizeof(int64_t) * m * KN);
+  if (!D || !J) { fprintf(stderr, "output: out of memory\n"); MPI_Abort(MPI_COMM_WORLD, 3); }
+  for (int64_t i = 0; i < m; i++)
+    for (int t = 0; t < KN; t++) {
+      D[i * KN + t] = sqrt(L[i].d[t]);         /* only the output needs the root */
+      J[i * KN + t] = L[i].j[t];
+    }
   int *cnt = malloc(sizeof(int) * p), *off = malloc(sizeof(int) * p);
   for (int r = 0; r < p; r++) {
-    cnt[r] = (int)(block_size(n, r, p) * K);
-    off[r] = (int)(block_first(n, r, p) * K);
+    cnt[r] = (int)(block_size(n, r, p) * KN);
+    off[r] = (int)(block_first(n, r, p) * KN);
   }
   double *Da = NULL; int64_t *Ja = NULL;
   if (!rank) {
-    Da = malloc(sizeof(double) * n * K); Ja = malloc(sizeof(int64_t) * n * K);
+    Da = malloc(sizeof(double) * n * KN); Ja = malloc(sizeof(int64_t) * n * KN);
     if (!Da || !Ja) { fprintf(stderr, "output: out of memory\n"); MPI_Abort(MPI_COMM_WORLD, 3); }
   }
-  MPI_Gatherv(D, (int)(m * K), MPI_DOUBLE, Da, cnt, off, MPI_DOUBLE, 0, MPI_COMM_WORLD);
-  MPI_Gatherv(J, (int)(m * K), MPI_INT64_T, Ja, cnt, off, MPI_INT64_T, 0, MPI_COMM_WORLD);
+  MPI_Gatherv(D, (int)(m * KN), MPI_DOUBLE, Da, cnt, off, MPI_DOUBLE, 0, MPI_COMM_WORLD);
+  MPI_Gatherv(J, (int)(m * KN), MPI_INT64_T, Ja, cnt, off, MPI_INT64_T, 0, MPI_COMM_WORLD);
   int err = 0;
-  if (!rank) err = write_knn(file, n, K, Ja, Da);
-  free(Da); free(Ja); free(cnt); free(off);
+  if (!rank) err = write_knn(file, n, KN, Ja, Da);
+  free(Da); free(Ja); free(cnt); free(off); free(D); free(J);
   return err;
 }
 
@@ -92,13 +98,14 @@ int main(int argc, char **argv) {
   if (!strcmp(mode_name, "blocking")) mode = MODE_BLOCKING;
   else if (!strcmp(mode_name, "comm")) mode = MODE_COMM;
   else if (strcmp(mode_name, "overlap")) die(rank, "unknown mode");
-  if (part != 1) die(rank, "only part 1 is implemented so far");
+  if (part < 1 || part > 3) die(rank, "PART is 1, 2 or 3");
+  if (part != 1 && mode != MODE_OVERLAP) die(rank, "--mode is for part 1 only");
   if (mode == MODE_COMM && (check || out)) die(rank, "mode comm computes no answer");
 
   /* ---- data: each process only its own points ---- */
   int64_t n = 0, d = 0, first = 0, m = 0;
   double *X = NULL;
-  if (!strcmp(data, "personal")) {
+  if (!strcmp(data, "personal")) {   /* AEM: the seed of the personal data set */
     n = want ? want : 1 << 19; d = 64;
     first = block_first(n, rank, p); m = block_size(n, rank, p);
     X = personal_share(AEM, n, d, first, m);
@@ -109,52 +116,58 @@ int main(int argc, char **argv) {
     else snprintf(path, sizeof path, DATA_DIR "%s.mat", data);
     if (read_share(path, rank, p, &n, &d, &first, &m, &X)) MPI_Abort(MPI_COMM_WORLD, 2);
   }
-  if (n <= K || n < p) die(rank, "too few points");
+  if (n <= KN || n < p) die(rank, "too few points");
   if (check && n > 20000) die(rank, "--check is for n <= 20000");
 
-  double *D = malloc(sizeof(double) * m * K);
-  int64_t *J = malloc(sizeof(int64_t) * m * K);
-  if (!X || !D || !J) { fprintf(stderr, "out of memory\n"); MPI_Abort(MPI_COMM_WORLD, 3); }
+  kbest *L = malloc(sizeof(kbest) * m);
+  if (!X || !L) { fprintf(stderr, "out of memory\n"); MPI_Abort(MPI_COMM_WORLD, 3); }
 
   /* ---- the computation, timed until the last process finishes ---- */
   timing t;
   MPI_Barrier(MPI_COMM_WORLD);
   double t0 = MPI_Wtime();
-  part1(MPI_COMM_WORLD, mode, n, d, K, X, D, J, &t);
-  double mine[4] = {MPI_Wtime() - t0, t.compute, t.comm, peak_mb()}, max[4], sum[4];
-  MPI_Reduce(mine, max, 4, MPI_DOUBLE, MPI_MAX, 0, MPI_COMM_WORLD);
-  MPI_Reduce(mine, sum, 4, MPI_DOUBLE, MPI_SUM, 0, MPI_COMM_WORLD);
+  if (part == 1) part1(MPI_COMM_WORLD, mode, n, d, X, L, &t);
+  else if (part == 2) part2(MPI_COMM_WORLD, n, d, X, L, &t);
+  else part3(MPI_COMM_WORLD, n, d, X, L, &t);
+  /* peak memory now: before the output, which gathers everything on rank 0 */
+  double mine[5] = {MPI_Wtime() - t0, t.compute, t.comm, peak_mb(), t.final}, max[5], sum[5];
+  MPI_Reduce(mine, max, 5, MPI_DOUBLE, MPI_MAX, 0, MPI_COMM_WORLD);
+  MPI_Reduce(mine, sum, 5, MPI_DOUBLE, MPI_SUM, 0, MPI_COMM_WORLD);
 
   if (!rank) {
     const char *job = getenv("SLURM_JOB_ID"), *step = getenv("SLURM_STEP_ID");
     const char *async = getenv("MPIR_CVAR_ASYNC_PROGRESS");
     int thread = async && atoi(async) && provided == MPI_THREAD_MULTIPLE;
     printf("n=%lld d=%lld p=%d part=%d mode=%s thread=%d\n"
-           "  total %.4f s | per process: compute avg %.4f max %.4f, in MPI avg %.4f max %.4f | "
-           "peak memory max %.0f MB\n",
+           "  total %.4f s | per process: compute avg %.4f max %.4f, in MPI avg %.4f max %.4f"
+           " (at the end avg %.4f) | peak memory max %.0f MB\n",
            (long long)n, (long long)d, p, part, mode_name, thread, max[0],
-           sum[1] / p, max[1], sum[2] / p, max[2], max[3]);
-    /* job,step,data,part,p,thread,total, then ours: mode,compute_avg,comm_avg,peak_mb */
-    printf("CSV,%s,%s,%s,%d,%d,%d,%.4f,%s,%.4f,%.4f,%.0f\n", job ? job : "local",
-           step ? step : "0", data, part, p, thread, max[0], mode_name,
-           sum[1] / p, sum[2] / p, max[3]);
+           sum[1] / p, max[1], sum[2] / p, max[2], sum[4] / p, max[3]);
+    /* job,step,data,part,p,thread,total, then ours:
+     * mode,compute_avg,comm_avg,final_avg,peak_mb,n,d */
+    printf("CSV,%s,%s,%s,%d,%d,%d,%.4f,%s,%.4f,%.4f,%.4f,%.0f,%lld,%lld\n",
+           job ? job : "local", step ? step : "0", data, part, p, thread, max[0], mode_name,
+           sum[1] / p, sum[2] / p, sum[4] / p, max[3], (long long)n, (long long)d);
     fflush(stdout);
   }
 
   /* ---- check and output ---- */
   int status = 0;
   if (check) {
-    int64_t bad = check_knn(MPI_COMM_WORLD, n, d, K, X, D, J);
+    int64_t bad = check_knn(MPI_COMM_WORLD, n, d, X, L);
+    int64_t evals = knn_evals;
+    MPI_Allreduce(MPI_IN_PLACE, &evals, 1, MPI_INT64_T, MPI_SUM, MPI_COMM_WORLD);
+    /* part 1: n^2; parts 2, 3: n^2/2, plus the diagonal tiles computed whole */
+    if (!rank) printf("  distances computed: %.4f n^2\n", (double)evals / ((double)n * n));
     if (!rank) printf("  check: %s p=%d (%lld of %lld points wrong)\n", bad ? "FAILED" : "OK", p,
                       (long long)bad, (long long)n);
     status = bad != 0;
   }
   if (out) {
-    for (int64_t s = 0; s < m * K; s++) D[s] = sqrt(D[s]);   /* only the output needs it */
-    if (gather_and_write(out, n, rank, p, D, J)) MPI_Abort(MPI_COMM_WORLD, 4);
+    if (gather_and_write(out, n, rank, p, L)) MPI_Abort(MPI_COMM_WORLD, 4);
     if (!rank) printf("  wrote %s\n", out);
   }
-  free(X); free(D); free(J);
+  free(X); free(L);
   MPI_Finalize();
   return status;
 }
