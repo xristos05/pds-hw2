@@ -12,6 +12,7 @@ import sys
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+import matplotlib.ticker
 import pandas as pd
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
@@ -53,8 +54,14 @@ def save(fig, name):
     plt.close(fig)
 
 
-# ---- 1. the main runs: p = 64, thread on --------------------------------
-m = real[(real.p == 64) & (real.thread == 1)]
+# The main configuration: the largest p that ran the main data sets with the
+# thread on (64 as planned; 32 when only single-node jobs worked).
+P = int(real[(real.thread == 1) & (real.data != "personal")].p.max()
+        if (real.data != "personal").any() else real.p.max())
+CORES = 2 * P
+
+# ---- 1. the main runs: p = P, thread on --------------------------------
+m = real[(real.p == P) & (real.thread == 1)]
 main = (m.groupby(["data", "part"]).agg(total=("total", "median"), runs=("total", "size"),
                                          peak_mb=("peak_mb", "max"))
         .reset_index())
@@ -67,7 +74,7 @@ if {"part 1 (s)", "part 2 (s)"} <= set(wide.columns):
 if {"part 1 (s)", "part 3 (s)"} <= set(wide.columns):
     wide["part1/part3"] = wide["part 1 (s)"] / wide["part 3 (s)"]
 wide["FAISS, 128 cores (s)"] = [FAISS.get(d, float("nan")) for d in wide.index]
-table("Total time, 64 processes x 2 cores, progress thread on (median)",
+table(f"Total time, {P} processes x 2 cores, progress thread on (median)",
       wide.reset_index(), "Total: from the start of the computation to the last process "
       "finishing, without reading the data.")
 mem = main.pivot(index="data", columns="part", values="peak_mb").loc[order]
@@ -90,7 +97,11 @@ if not s.empty:
         ax.plot(med.index, med[p0] * p0 / med.index, color=COLOR[part],
                 linewidth=1, linestyle=":")
     ax.set_xscale("log", base=2); ax.set_yscale("log")
-    ax.set_xticks([8, 16, 32, 64]); ax.set_xticklabels(["8", "16", "32", "64"])
+    ps = sorted(s.p.unique())
+    ax.set_xticks(ps); ax.set_xticklabels([str(p) for p in ps])
+    ax.xaxis.set_minor_locator(matplotlib.ticker.NullLocator())
+    ax.yaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda y, _: f"{y:g}"))
+    ax.yaxis.set_minor_formatter(matplotlib.ticker.FuncFormatter(lambda y, _: f"{y:g}"))
     ax.set_xlabel("processes p (2 cores each)"); ax.set_ylabel("total time (s)")
     ax.set_title("Personal data set: time as p grows (dotted: ideal)", color=INK,
                  fontsize=9, loc="left")
@@ -110,8 +121,8 @@ if not s.empty:
 # ---- 3. Part 1: how much communication is hidden -----------------------------
 h = t[(t.data == "personal") & (t.part == 1)]
 cfg = []
-for p, th, name in [(64, 1, "64 x 2 cores, thread on"), (64, 0, "64 x 2 cores, thread off"),
-                    (128, 0, "128 x 1 core, thread off")]:
+for p, th, name in [(P, 1, f"{P} x 2 cores, thread on"), (P, 0, f"{P} x 2 cores, thread off"),
+                    (2 * P, 0, f"{2 * P} x 1 core, thread off")]:
     g = h[(h.p == p) & (h.thread == th)].groupby("mode")
     med = g.median(numeric_only=True)
     if not {"overlap", "blocking", "comm"} <= set(med.index):
@@ -129,7 +140,7 @@ for p, th, name in [(64, 1, "64 x 2 cores, thread on"), (64, 0, "64 x 2 cores, t
     })
 if cfg:
     cfg = pd.DataFrame(cfg)
-    table("Part 1, personal data set, same 128 cores: communication hidden",
+    table(f"Part 1, personal data set, same {CORES} cores: communication hidden",
           cfg, "compute: time in the kernel (blocking run); comm alone: the ring with no "
           "computation; in MPI, overlap: posting + waiting in the real run; hidden = "
           "1 - (in MPI, overlap) / (comm alone).")
@@ -149,9 +160,9 @@ if cfg:
     save(fig, "hiding")
 
 # ---- 4. variation on a shared cluster ------------------------------------------
-v = real[(real.data == "personal") & (real.part == 3) & (real.p == 64) & (real.thread == 1)]
+v = real[(real.data == "personal") & (real.part == 3) & (real.p == P) & (real.thread == 1)]
 if len(v) >= 2:
-    table("Part 3, personal, 64 x 2 cores: the same run, repeated",
+    table(f"Part 3, personal, {P} x 2 cores: the same run, repeated",
           pd.DataFrame([{"runs": len(v), "min (s)": v.total.min(), "median (s)": v.total.median(),
                          "max (s)": v.total.max(), "std (s)": v.total.std(),
                          "std / mean": v.total.std() / v.total.mean()}]))
