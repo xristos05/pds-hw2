@@ -1,0 +1,44 @@
+job 2829833 (scale) on cn39: 8 tasks x 2 cpus, Wed Dec 23 01:02:10 AM EET 2026
+--- step: thread=1 personal 1
+n=524288 d=64 p=8 part=1 mode=overlap thread=1
+  total 193.3108 s | per process: compute avg 171.1000 max 193.2901, in MPI avg 7.3595 max 14.8883 (at the end avg 0.0000) | peak memory max 135 MB
+CSV,2829833,0,personal,1,8,1,193.3108,overlap,171.1000,7.3595,0.0000,135,524288,64
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+--- step: thread=1 personal 2
+n=524288 d=64 p=8 part=2 mode=overlap thread=1
+  total 97.2129 s | per process: compute avg 91.4660 max 97.0979, in MPI avg 5.7236 max 11.3453 (at the end avg 5.7232) | peak memory max 219 MB
+CSV,2829833,1,personal,2,8,1,97.2129,overlap,91.4660,5.7236,5.7232,219,524288,64
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+--- step: thread=1 personal 3
+n=524288 d=64 p=8 part=3 mode=overlap thread=1
+  total 95.9211 s | per process: compute avg 90.8697 max 95.9015, in MPI avg 0.1772 max 0.6834 (at the end avg 0.1748) | peak memory max 177 MB
+CSV,2829833,2,personal,3,8,1,95.9211,overlap,90.8697,0.1772,0.1748,177,524288,64
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+           JobID   NTasks  AllocCPUS    Elapsed     MaxRSS      State 
+---------------- -------- ---------- ---------- ---------- ---------- 
+         2829833                  16   00:06:32               RUNNING 
+   2829833.batch        1         16   00:06:32               RUNNING 
+       2829833.0        8         16   00:03:15    138512K  COMPLETED 
+       2829833.1        8         16   00:01:38    210712K  COMPLETED 
+       2829833.2        8         16   00:01:37    169328K  COMPLETED 

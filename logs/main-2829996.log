@@ -1,0 +1,629 @@
+job 2829996 (main) on cn32: 32 tasks x 2 cpus, Wed Dec 23 04:19:49 AM EET 2026
+--- step: thread=1 mnist 1
+[1797992391.189890] [cn32:330686:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992391.189890] [cn32:330688:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992391.190356] [cn32:330703:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992391.190448] [cn32:330701:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992391.192834] [cn32:330696:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992391.192833] [cn32:330700:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992391.193781] [cn32:330712:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992391.197580] [cn32:330691:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992391.238566] [cn32:330710:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992391.238639] [cn32:330694:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992391.242216] [cn32:330698:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992391.246255] [cn32:330689:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992391.246361] [cn32:330699:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992391.296286] [cn32:330690:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992391.296316] [cn32:330692:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992391.299709] [cn32:330704:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992391.340824] [cn32:330716:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992391.340917] [cn32:330714:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992391.341896] [cn32:330706:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992391.343554] [cn32:330708:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992391.343761] [cn32:330702:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992391.349984] [cn32:330685:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992391.349994] [cn32:330695:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992391.349973] [cn32:330715:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992391.351049] [cn32:330693:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992391.351356] [cn32:330705:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992391.354838] [cn32:330713:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992391.355623] [cn32:330709:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992391.355838] [cn32:330707:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992391.356565] [cn32:330687:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992391.356558] [cn32:330711:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992391.356873] [cn32:330697:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+n=70000 d=784 p=32 part=1 mode=overlap thread=1
+  total 8.0202 s | per process: compute avg 7.8999 max 8.0155, in MPI avg 0.0011 max 0.0019 (at the end avg 0.0000) | peak memory max 76 MB
+CSV,2829996,0,mnist,1,32,1,8.0202,overlap,7.8999,0.0011,0.0000,76,70000,784
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+--- step: thread=1 mnist 2
+[1797992402.572836] [cn32:330834:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992402.572836] [cn32:330836:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992402.622133] [cn32:330830:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992402.622133] [cn32:330832:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992402.623945] [cn32:330838:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992402.624973] [cn32:330840:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992402.636905] [cn32:330851:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992402.681307] [cn32:330831:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992402.719317] [cn32:330856:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992402.719374] [cn32:330829:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992402.719390] [cn32:330839:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992402.722445] [cn32:330841:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992402.722444] [cn32:330843:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992402.733267] [cn32:330837:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992402.733277] [cn32:330857:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992402.733270] [cn32:330859:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992402.733379] [cn32:330833:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992402.733291] [cn32:330835:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992402.738401] [cn32:330849:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992402.738520] [cn32:330858:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992402.738520] [cn32:330860:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992402.738872] [cn32:330848:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992402.740576] [cn32:330846:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992402.742355] [cn32:330854:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992402.742851] [cn32:330842:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992402.742851] [cn32:330844:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992402.746431] [cn32:330853:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992402.746629] [cn32:330847:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992402.747182] [cn32:330845:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992402.747416] [cn32:330855:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992402.753418] [cn32:330850:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992402.753418] [cn32:330852:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+n=70000 d=784 p=32 part=2 mode=overlap thread=1
+  total 4.1997 s | per process: compute avg 4.1091 max 4.1764, in MPI avg 0.0819 max 0.1519 (at the end avg 0.0811) | peak memory max 98 MB
+CSV,2829996,1,mnist,2,32,1,4.1997,overlap,4.1091,0.0819,0.0811,98,70000,784
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+--- step: thread=1 mnist 3 -o /scratch/c/ctriaa/knn-mnist.mat
+[1797992409.187032] [cn32:330979:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992409.187032] [cn32:330981:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992409.202510] [cn32:330977:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992409.202811] [cn32:330975:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992409.211513] [cn32:330983:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992409.212009] [cn32:330989:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992409.286963] [cn32:330987:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992409.294042] [cn32:330967:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992409.294979] [cn32:330996:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992409.301443] [cn32:330988:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992409.349366] [cn32:330986:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992409.351188] [cn32:330995:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992409.351186] [cn32:330997:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992409.352967] [cn32:330984:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992409.356671] [cn32:330978:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992409.358913] [cn32:330974:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992409.359889] [cn32:330969:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992409.362857] [cn32:330994:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992409.365043] [cn32:330985:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992409.365100] [cn32:330982:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992409.376745] [cn32:330993:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992409.379787] [cn32:330971:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992409.380236] [cn32:330973:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992409.384288] [cn32:330980:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992409.388292] [cn32:330972:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992409.390785] [cn32:330976:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992409.390898] [cn32:330992:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992409.390911] [cn32:330968:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992409.391307] [cn32:330991:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992409.391344] [cn32:330990:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992409.391501] [cn32:330966:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992409.391573] [cn32:330970:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+n=70000 d=784 p=32 part=3 mode=overlap thread=1
+  total 4.1771 s | per process: compute avg 4.1102 max 4.1701, in MPI avg 0.0122 max 0.0543 (at the end avg 0.0096) | peak memory max 76 MB
+CSV,2829996,2,mnist,3,32,1,4.1771,overlap,4.1102,0.0122,0.0096,76,70000,784
+  wrote /scratch/c/ctriaa/knn-mnist.mat
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+--- step: thread=1 sift1m 1
+[1797992415.852985] [cn32:331108:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992415.852971] [cn32:331112:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992415.852971] [cn32:331114:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992415.853136] [cn32:331106:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992415.886394] [cn32:331104:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992415.888783] [cn32:331116:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992415.889259] [cn32:331110:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992415.933436] [cn32:331123:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992415.943996] [cn32:331119:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992415.943996] [cn32:331121:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992415.943983] [cn32:331125:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992415.946528] [cn32:331100:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992415.951662] [cn32:331107:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992415.968097] [cn32:331120:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992415.968097] [cn32:331122:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992415.971577] [cn32:331118:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992415.973638] [cn32:331113:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992415.976033] [cn32:331105:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992415.976360] [cn32:331129:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992416.007647] [cn32:331128:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992416.009048] [cn32:331124:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992416.012715] [cn32:331111:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992416.013069] [cn32:331115:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992416.021076] [cn32:331126:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992416.021076] [cn32:331130:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992416.022578] [cn32:331117:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992416.023320] [cn32:331102:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992416.028281] [cn32:331101:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992416.028270] [cn32:331103:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992416.028282] [cn32:331099:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992416.028512] [cn32:331127:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992416.028952] [cn32:331109:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+n=1000000 d=128 p=32 part=1 mode=overlap thread=1
+  total 284.1444 s | per process: compute avg 280.8968 max 284.1341, in MPI avg 0.0013 max 0.0022 (at the end avg 0.0000) | peak memory max 132 MB
+CSV,2829996,3,sift1m,1,32,1,284.1444,overlap,280.8968,0.0013,0.0000,132,1000000,128
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+--- step: thread=1 sift1m 2
+[1797992702.909609] [cn32:333007:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992702.909609] [cn32:333009:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992702.909644] [cn32:333002:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992702.910469] [cn32:333004:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992702.911768] [cn32:333032:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992702.912082] [cn32:333030:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992702.915851] [cn32:333028:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992702.923743] [cn32:333008:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992702.923733] [cn32:333027:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992702.926367] [cn32:333010:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992702.926378] [cn32:333016:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992702.931021] [cn32:333026:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992702.934555] [cn32:333015:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992702.936728] [cn32:333005:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992702.936810] [cn32:333020:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992702.980626] [cn32:333011:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992702.980635] [cn32:333031:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992702.982843] [cn32:333029:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992702.983450] [cn32:333017:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992702.983436] [cn32:333033:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992702.985687] [cn32:333019:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992702.985687] [cn32:333021:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992702.990317] [cn32:333006:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992702.991558] [cn32:333022:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992702.993450] [cn32:333013:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992702.994178] [cn32:333018:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992702.994263] [cn32:333012:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992702.994345] [cn32:333014:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992702.995995] [cn32:333023:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992702.995995] [cn32:333025:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992702.998668] [cn32:333024:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992702.999798] [cn32:333003:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+n=1000000 d=128 p=32 part=2 mode=overlap thread=1
+  total 163.5753 s | per process: compute avg 161.3395 max 163.2455, in MPI avg 2.1818 max 3.9383 (at the end avg 2.1809) | peak memory max 290 MB
+CSV,2829996,4,sift1m,2,32,1,163.5753,overlap,161.3395,2.1818,2.1809,290,1000000,128
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+--- step: thread=1 sift1m 3 -o /scratch/c/ctriaa/knn-sift1m.mat
+[1797992869.610472] [cn32:333329:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992869.610456] [cn32:333331:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992869.610456] [cn32:333333:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992869.616892] [cn32:333319:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992869.616892] [cn32:333321:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992869.617907] [cn32:333327:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992869.703451] [cn32:333325:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992869.705787] [cn32:333346:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992869.705787] [cn32:333348:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992869.706718] [cn32:333335:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992869.709297] [cn32:333320:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992869.784303] [cn32:333342:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992869.784303] [cn32:333344:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992869.787513] [cn32:333347:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992869.787540] [cn32:333349:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992869.789002] [cn32:333323:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992869.793039] [cn32:333337:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992869.796382] [cn32:333330:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992869.796382] [cn32:333332:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992869.798227] [cn32:333340:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992869.798268] [cn32:333336:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992869.799125] [cn32:333339:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992869.799125] [cn32:333341:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992869.799280] [cn32:333345:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992869.799897] [cn32:333326:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992869.799897] [cn32:333328:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992869.801320] [cn32:333338:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992869.801945] [cn32:333324:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992869.802137] [cn32:333322:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992869.802429] [cn32:333343:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992869.804644] [cn32:333334:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797992869.804808] [cn32:333318:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+n=1000000 d=128 p=32 part=3 mode=overlap thread=1
+  total 162.9681 s | per process: compute avg 161.4094 max 162.9455, in MPI avg 0.2303 max 1.2327 (at the end avg 0.2256) | peak memory max 154 MB
+CSV,2829996,5,sift1m,3,32,1,162.9681,overlap,161.4094,0.2303,0.2256,154,1000000,128
+  wrote /scratch/c/ctriaa/knn-sift1m.mat
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+--- step: thread=1 personal 1
+[1797993040.880420] [cn32:333755:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993040.880420] [cn32:333757:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993040.880437] [cn32:333768:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993040.882645] [cn32:333749:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993040.883017] [cn32:333747:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993040.884849] [cn32:333766:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993040.889462] [cn32:333745:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993040.889501] [cn32:333762:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993040.889501] [cn32:333764:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993040.891181] [cn32:333754:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993040.934387] [cn32:333748:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993040.938597] [cn32:333751:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993040.940604] [cn32:333759:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993040.942068] [cn32:333752:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993040.950503] [cn32:333756:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993040.951363] [cn32:333744:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993040.967573] [cn32:333771:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993040.969483] [cn32:333761:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993040.970458] [cn32:333770:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993040.970940] [cn32:333772:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993040.972051] [cn32:333753:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993040.972794] [cn32:333743:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993040.972843] [cn32:333769:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993040.975323] [cn32:333767:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993040.977597] [cn32:333763:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993040.977597] [cn32:333765:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993040.978093] [cn32:333746:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993040.980805] [cn32:333758:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993040.980805] [cn32:333760:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993040.981809] [cn32:333742:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993040.986537] [cn32:333773:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993040.988564] [cn32:333750:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+n=524288 d=64 p=32 part=1 mode=overlap thread=1
+  total 48.5932 s | per process: compute avg 48.0093 max 48.5879, in MPI avg 0.0010 max 0.0021 (at the end avg 0.0000) | peak memory max 57 MB
+CSV,2829996,6,personal,1,32,1,48.5932,overlap,48.0093,0.0010,0.0000,57,524288,64
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+[WARNING] yaksa: 1 leaked handle pool objects
+--- step: thread=1 personal 2
+[1797993091.642425] [cn32:333942:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993091.669926] [cn32:333940:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993091.735813] [cn32:333944:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993091.747881] [cn32:333930:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993091.748847] [cn32:333926:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993091.748847] [cn32:333928:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993091.749610] [cn32:333932:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993091.792659] [cn32:333939:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993091.792748] [cn32:333927:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993091.794375] [cn32:333925:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993091.794372] [cn32:333937:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993091.796007] [cn32:333951:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993091.798906] [cn32:333938:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993091.844101] [cn32:333945:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993091.844101] [cn32:333947:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993091.845118] [cn32:333953:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993091.850968] [cn32:333952:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993091.850957] [cn32:333954:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993091.851333] [cn32:333955:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993091.852261] [cn32:333950:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993091.852458] [cn32:333933:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993091.852677] [cn32:333935:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993091.853180] [cn32:333929:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993091.855131] [cn32:333943:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993091.855644] [cn32:333936:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993091.857879] [cn32:333934:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993091.858120] [cn32:333941:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993091.858114] [cn32:333948:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993091.859058] [cn32:333946:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993091.859089] [cn32:333949:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993091.859334] [cn32:333931:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993091.861645] [cn32:333956:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+n=524288 d=64 p=32 part=2 mode=overlap thread=1
+  total 28.3074 s | per process: compute avg 27.8735 max 28.1397, in MPI avg 0.4054 max 0.7175 (at the end avg 0.4047) | peak memory max 141 MB
+CSV,2829996,7,personal,2,32,1,28.3074,overlap,27.8735,0.4054,0.4047,141,524288,64
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+--- step: thread=1 personal 3 -o knn-personal.mat
+[1797993122.398697] [cn32:334073:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993122.398697] [cn32:334075:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993122.398709] [cn32:334093:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993122.398748] [cn32:334087:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993122.425198] [cn32:334085:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993122.426892] [cn32:334077:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993122.429263] [cn32:334098:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993122.431376] [cn32:334100:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993122.434436] [cn32:334076:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993122.434422] [cn32:334086:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993122.434822] [cn32:334095:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993122.440642] [cn32:334083:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993122.440645] [cn32:334091:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993122.440654] [cn32:334097:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993122.443839] [cn32:334069:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993122.471423] [cn32:334080:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993122.472108] [cn32:334072:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993122.473844] [cn32:334070:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993122.479879] [cn32:334074:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993122.479883] [cn32:334078:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993122.480487] [cn32:334090:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993122.480487] [cn32:334092:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993122.483221] [cn32:334099:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993122.485098] [cn32:334081:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993122.487416] [cn32:334088:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993122.487612] [cn32:334084:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993122.492661] [cn32:334082:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993122.492695] [cn32:334079:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993122.494775] [cn32:334094:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993122.494775] [cn32:334096:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993122.499790] [cn32:334089:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+[1797993122.500232] [cn32:334071:0]     ucp_context.c:1234 UCX  WARN  transport 'rc' is not available, please use one or more of: mm, posix, self, shm, sm, sysv, tcp
+n=524288 d=64 p=32 part=3 mode=overlap thread=1
+  total 28.4258 s | per process: compute avg 28.0365 max 28.4181, in MPI avg 0.0715 max 0.4250 (at the end avg 0.0690) | peak memory max 70 MB
+CSV,2829996,8,personal,3,32,1,28.4258,overlap,28.0365,0.0715,0.0690,70,524288,64
+  wrote knn-personal.mat
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+[WARNING] yaksa: 2 leaked handle pool objects
+           JobID   NTasks  AllocCPUS    Elapsed     MaxRSS      State 
+---------------- -------- ---------- ---------- ---------- ---------- 
+         2829996                  64   00:12:45               RUNNING 
+   2829996.batch        1         64   00:12:45               RUNNING 
+       2829996.0       32         64   00:00:11      3092K  COMPLETED 
+       2829996.1       32         64   00:00:07      3076K  COMPLETED 
+       2829996.2       32         64   00:00:06      3076K  COMPLETED 
+       2829996.3       32         64   00:04:47    135312K  COMPLETED 
+       2829996.4       32         64   00:02:47    288036K  COMPLETED 
+       2829996.5       32         64   00:02:51    150920K  COMPLETED 
+       2829996.6       32         64   00:00:51     58764K  COMPLETED 
+       2829996.7       32         64   00:00:31    138764K  COMPLETED 
+       2829996.8       32         64   00:00:31     68380K  COMPLETED 

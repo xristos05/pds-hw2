@@ -1,0 +1,269 @@
+job 2829832 (p128) on cn[35-36]: 128 tasks x 1 cpus, Wed Dec 23 12:03:46 AM EET 2026
+--- step: thread=0 personal 1 --mode overlap
+[1797977159.538357] [cn35:275540:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.538357] [cn35:275542:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.538357] [cn35:275544:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.538357] [cn35:275546:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.538362] [cn35:275548:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.538362] [cn35:275550:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.538362] [cn35:275552:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.538362] [cn35:275554:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.538357] [cn35:275556:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.538357] [cn35:275558:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.538357] [cn35:275560:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.538357] [cn35:275562:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.538366] [cn35:275563:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.538363] [cn35:275564:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.538366] [cn35:275565:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.538363] [cn35:275566:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.538366] [cn35:275567:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.538363] [cn35:275568:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.538366] [cn35:275569:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.538363] [cn35:275570:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.538362] [cn35:275572:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.538362] [cn35:275574:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.538362] [cn35:275576:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.538362] [cn35:275578:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.538360] [cn35:275580:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.538360] [cn35:275582:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.538360] [cn35:275584:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.538360] [cn35:275586:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.538367] [cn35:275590:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.538419] [cn35:275539:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.538419] [cn35:275541:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.538418] [cn35:275543:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.538418] [cn35:275545:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.538422] [cn35:275547:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.538422] [cn35:275549:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.538422] [cn35:275551:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.538422] [cn35:275553:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.538423] [cn35:275555:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.538423] [cn35:275557:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.538423] [cn35:275559:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.538423] [cn35:275561:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.538422] [cn35:275571:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.538422] [cn35:275573:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.538422] [cn35:275575:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.538422] [cn35:275577:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.538452] [cn35:275579:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.538452] [cn35:275581:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.538452] [cn35:275583:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.538452] [cn35:275585:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.538473] [cn35:275589:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.538413] [cn35:275595:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.538413] [cn35:275597:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.538413] [cn35:275599:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.538413] [cn35:275601:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.539314] [cn35:275588:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.539313] [cn35:275592:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.539314] [cn35:275594:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.539337] [cn35:275587:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.539337] [cn35:275591:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.539338] [cn35:275593:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.539354] [cn35:275596:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.539354] [cn35:275598:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:43543) failed: Connection timed out
+[1797977159.539354] [cn35:275600:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:43543) failed: Connection timed out
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+[2026-12-23T00:05:59.577] error: *** STEP 2829832.0 ON cn35 CANCELLED AT 2026-12-23T00:05:59 DUE to SIGNAL Killed ***
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+srun: error: cn35: tasks 0-62: Killed
+srun: Terminating StepId=2829832.0
+srun: error: cn36: tasks 63-127: Killed
+srun: Force Terminated StepId=2829832.0
+--- step: thread=0 personal 1 --mode blocking
+[1797977294.706439] [cn35:275915:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.706439] [cn35:275917:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.706439] [cn35:275921:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.707331] [cn35:275919:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.707350] [cn35:275860:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.707350] [cn35:275862:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.707350] [cn35:275864:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.707350] [cn35:275866:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.707362] [cn35:275868:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.707362] [cn35:275870:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.707362] [cn35:275872:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.707362] [cn35:275874:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.707356] [cn35:275876:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.707355] [cn35:275878:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.707355] [cn35:275880:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.707355] [cn35:275882:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.707357] [cn35:275884:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.707357] [cn35:275886:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.707357] [cn35:275888:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.707357] [cn35:275890:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.707360] [cn35:275892:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.707360] [cn35:275894:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.707360] [cn35:275896:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.707360] [cn35:275898:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.707359] [cn35:275900:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.707359] [cn35:275902:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.707359] [cn35:275904:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.707359] [cn35:275906:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.707357] [cn35:275908:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.707357] [cn35:275910:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.707357] [cn35:275912:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.707357] [cn35:275914:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.707345] [cn35:275916:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.707345] [cn35:275918:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.707345] [cn35:275920:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.707373] [cn35:275859:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.707373] [cn35:275861:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.707373] [cn35:275865:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.707457] [cn35:275867:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.707456] [cn35:275869:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.707456] [cn35:275871:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.707456] [cn35:275873:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.707448] [cn35:275875:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.707448] [cn35:275877:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.707448] [cn35:275879:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.707448] [cn35:275881:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.707436] [cn35:275883:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.707436] [cn35:275885:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.707436] [cn35:275887:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.707436] [cn35:275889:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.707430] [cn35:275891:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.707430] [cn35:275893:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.707429] [cn35:275895:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.707429] [cn35:275897:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.707458] [cn35:275899:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.707458] [cn35:275901:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.707458] [cn35:275903:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.707458] [cn35:275905:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.707440] [cn35:275907:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.707439] [cn35:275909:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.707440] [cn35:275911:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.707440] [cn35:275913:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:51923) failed: Connection timed out
+[1797977294.709071] [cn35:275863:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:51923) failed: Connection timed out
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+[2026-12-23T00:08:14.743] error: *** STEP 2829832.1 ON cn35 CANCELLED AT 2026-12-23T00:08:14 DUE to SIGNAL Killed ***
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+srun: error: cn35: tasks 0-62: Killed
+srun: Terminating StepId=2829832.1
+srun: error: cn36: tasks 63-127: Killed
+srun: Force Terminated StepId=2829832.1
+--- step: thread=0 personal 1 --mode comm
+[1797977429.874385] [cn35:276237:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.874385] [cn35:276239:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.874385] [cn35:276241:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.874385] [cn35:276243:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.874383] [cn35:276245:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.874383] [cn35:276247:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.874383] [cn35:276249:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.874383] [cn35:276251:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.874381] [cn35:276253:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.874381] [cn35:276255:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.874381] [cn35:276257:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.874381] [cn35:276259:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.874388] [cn35:276261:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.874388] [cn35:276263:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.874388] [cn35:276265:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.874388] [cn35:276267:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.874384] [cn35:276269:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.874384] [cn35:276271:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.874384] [cn35:276273:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.874384] [cn35:276275:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.874386] [cn35:276277:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.874386] [cn35:276279:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.874386] [cn35:276281:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.874386] [cn35:276283:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.874380] [cn35:276285:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.874380] [cn35:276287:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.874380] [cn35:276289:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.874380] [cn35:276291:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.874381] [cn35:276293:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.874380] [cn35:276295:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.874381] [cn35:276297:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.874484] [cn35:276236:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.874485] [cn35:276238:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.874485] [cn35:276240:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.874477] [cn35:276244:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.874477] [cn35:276246:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.874477] [cn35:276248:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.874477] [cn35:276252:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.874477] [cn35:276254:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.874477] [cn35:276256:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.874477] [cn35:276258:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.874460] [cn35:276260:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.874460] [cn35:276262:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.874460] [cn35:276264:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.874460] [cn35:276266:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.874456] [cn35:276268:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.874456] [cn35:276270:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.874457] [cn35:276272:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.874456] [cn35:276274:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.874479] [cn35:276276:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.874479] [cn35:276278:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.874479] [cn35:276280:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.874479] [cn35:276282:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.874482] [cn35:276284:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.874482] [cn35:276286:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.874482] [cn35:276288:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.874482] [cn35:276290:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.874444] [cn35:276292:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.874444] [cn35:276294:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.874444] [cn35:276296:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.874444] [cn35:276298:0]            sock.c:334  UCX  ERROR   connect(fd=81, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.875340] [cn35:276242:0]            sock.c:334  UCX  ERROR   connect(fd=85, dest_addr=10.4.96.36:34381) failed: Connection timed out
+[1797977429.876831] [cn35:276250:0]            sock.c:334  UCX  ERROR   connect(fd=82, dest_addr=10.4.96.36:34381) failed: Connection timed out
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+[2026-12-23T00:10:29.913] error: *** STEP 2829832.2 ON cn35 CANCELLED AT 2026-12-23T00:10:29 DUE to SIGNAL Killed ***
+srun: error: cn36: tasks 63-127: Killed
+srun: Terminating StepId=2829832.2
+srun: error: cn35: tasks 0-62: Killed
+srun: Force Terminated StepId=2829832.2
+           JobID   NTasks  AllocCPUS    Elapsed     MaxRSS      State 
+---------------- -------- ---------- ---------- ---------- ---------- 
+         2829832                 128   00:06:46               RUNNING 
+   2829832.batch        1         63   00:06:46               RUNNING 
+       2829832.0      128        128   00:02:13        21M CANCELLED+ 
+       2829832.1      128        128   00:02:15        21M CANCELLED+ 
+       2829832.2      128        128   00:02:16        21M CANCELLED+ 

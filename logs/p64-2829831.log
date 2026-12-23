@@ -1,0 +1,2021 @@
+job 2829831 (p64) on cn[39-41]: 64 tasks x 2 cpus, Wed Dec 23 12:03:46 AM EET 2026
+--- step: thread=1 personal 1 --mode overlap
+[1797977156.801419] [cn40:276132:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45273) failed: Connection timed out
+[1797977156.801421] [cn40:276133:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45273) failed: Connection timed out
+[1797977156.801419] [cn40:276134:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45273) failed: Connection timed out
+[1797977156.801421] [cn40:276135:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45273) failed: Connection timed out
+[1797977156.801420] [cn40:276136:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45273) failed: Connection timed out
+[1797977156.801395] [cn40:276137:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45273) failed: Connection timed out
+[1797977156.801420] [cn40:276138:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45273) failed: Connection timed out
+[1797977156.801395] [cn40:276139:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45273) failed: Connection timed out
+[1797977156.801427] [cn40:276140:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45273) failed: Connection timed out
+[1797977156.801418] [cn40:276141:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45273) failed: Connection timed out
+[1797977156.801427] [cn40:276142:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45273) failed: Connection timed out
+[1797977156.801418] [cn40:276143:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45273) failed: Connection timed out
+[1797977156.801436] [cn40:276144:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45273) failed: Connection timed out
+[1797977156.801424] [cn40:276145:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45273) failed: Connection timed out
+[1797977156.801436] [cn40:276146:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45273) failed: Connection timed out
+[1797977156.801424] [cn40:276147:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45273) failed: Connection timed out
+[1797977156.801430] [cn40:276148:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45273) failed: Connection timed out
+[1797977156.801430] [cn40:276150:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45273) failed: Connection timed out
+[1797977156.801418] [cn40:276151:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45273) failed: Connection timed out
+[1797977156.801417] [cn40:276152:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45273) failed: Connection timed out
+[1797977156.801426] [cn40:276153:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45273) failed: Connection timed out
+[1797977156.801426] [cn40:276154:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45273) failed: Connection timed out
+[1797977156.801438] [cn40:276155:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45273) failed: Connection timed out
+[1797977156.801438] [cn40:276156:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45273) failed: Connection timed out
+[1797977156.801441] [cn40:276157:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45273) failed: Connection timed out
+[1797977156.801441] [cn40:276158:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45273) failed: Connection timed out
+[1797977156.801447] [cn40:276129:0]            sock.c:334  UCX  ERROR   connect(fd=19, dest_addr=10.4.96.39:45273) failed: Connection timed out
+[1797977156.801428] [cn40:276130:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45273) failed: Connection timed out
+[1797977156.801447] [cn40:276131:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45273) failed: Connection timed out
+[1797977156.801447] [cn40:276149:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45273) failed: Connection timed out
+[1797977156.802374] [cn40:276128:0]            sock.c:334  UCX  ERROR   connect(fd=19, dest_addr=10.4.96.39:45273) failed: Connection timed out
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+[2026-12-23T00:05:56.833] error: *** STEP 2829831.0 ON cn39 CANCELLED AT 2026-12-23T00:05:56 DUE to SIGNAL Killed ***
+srun: error: cn41: tasks 62-63: Killed
+srun: Terminating StepId=2829831.0
+srun: error: cn40: tasks 31-61: Killed
+srun: error: cn39: tasks 0-30: Killed
+srun: Force Terminated StepId=2829831.0
+--- step: thread=1 personal 1 --mode blocking
+[1797977287.873435] [cn40:276557:0]            sock.c:334  UCX  ERROR   connect(fd=19, dest_addr=10.4.96.39:50907) failed: Connection timed out
+[1797977287.873415] [cn40:276558:0]            sock.c:334  UCX  ERROR   connect(fd=19, dest_addr=10.4.96.39:50907) failed: Connection timed out
+[1797977287.873435] [cn40:276559:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:50907) failed: Connection timed out
+[1797977287.873414] [cn40:276560:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:50907) failed: Connection timed out
+[1797977287.873416] [cn40:276562:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:50907) failed: Connection timed out
+[1797977287.873416] [cn40:276564:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:50907) failed: Connection timed out
+[1797977287.873448] [cn40:276565:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:50907) failed: Connection timed out
+[1797977287.873413] [cn40:276566:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:50907) failed: Connection timed out
+[1797977287.873413] [cn40:276568:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:50907) failed: Connection timed out
+[1797977287.873444] [cn40:276569:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:50907) failed: Connection timed out
+[1797977287.873454] [cn40:276570:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:50907) failed: Connection timed out
+[1797977287.873442] [cn40:276571:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:50907) failed: Connection timed out
+[1797977287.873454] [cn40:276572:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:50907) failed: Connection timed out
+[1797977287.873433] [cn40:276574:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:50907) failed: Connection timed out
+[1797977287.873433] [cn40:276576:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:50907) failed: Connection timed out
+[1797977287.873444] [cn40:276577:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:50907) failed: Connection timed out
+[1797977287.873408] [cn40:276578:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:50907) failed: Connection timed out
+[1797977287.873444] [cn40:276579:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:50907) failed: Connection timed out
+[1797977287.873434] [cn40:276580:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:50907) failed: Connection timed out
+[1797977287.873434] [cn40:276581:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:50907) failed: Connection timed out
+[1797977287.873432] [cn40:276582:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:50907) failed: Connection timed out
+[1797977287.873432] [cn40:276583:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:50907) failed: Connection timed out
+[1797977287.873462] [cn40:276584:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:50907) failed: Connection timed out
+[1797977287.873462] [cn40:276585:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:50907) failed: Connection timed out
+[1797977287.873445] [cn40:276586:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:50907) failed: Connection timed out
+[1797977287.873445] [cn40:276587:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:50907) failed: Connection timed out
+[1797977287.873461] [cn40:276561:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:50907) failed: Connection timed out
+[1797977287.873461] [cn40:276563:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:50907) failed: Connection timed out
+[1797977287.873464] [cn40:276567:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:50907) failed: Connection timed out
+[1797977287.873467] [cn40:276573:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:50907) failed: Connection timed out
+[1797977287.873468] [cn40:276575:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:50907) failed: Connection timed out
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+[2026-12-23T00:08:07.905] error: *** STEP 2829831.1 ON cn39 CANCELLED AT 2026-12-23T00:08:07 DUE to SIGNAL Killed ***
+[2026-12-23T00:08:07.905] error: *** STEP 2829831.1 ON cn39 CANCELLED AT 2026-12-23T00:08:07 DUE to SIGNAL Killed ***
+srun: error: cn41: tasks 62-63: Killed
+srun: Terminating StepId=2829831.1
+srun: error: cn40: tasks 31-61: Killed
+srun: error: cn39: tasks 0-30: Killed
+srun: Force Terminated StepId=2829831.1
+--- step: thread=1 personal 1 --mode comm
+[1797977418.945414] [cn40:276913:0]            sock.c:334  UCX  ERROR   connect(fd=19, dest_addr=10.4.96.39:45727) failed: Connection timed out
+[1797977418.945416] [cn40:276914:0]            sock.c:334  UCX  ERROR   connect(fd=19, dest_addr=10.4.96.39:45727) failed: Connection timed out
+[1797977418.945414] [cn40:276915:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45727) failed: Connection timed out
+[1797977418.945416] [cn40:276916:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45727) failed: Connection timed out
+[1797977418.945411] [cn40:276917:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45727) failed: Connection timed out
+[1797977418.945398] [cn40:276918:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45727) failed: Connection timed out
+[1797977418.945411] [cn40:276919:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45727) failed: Connection timed out
+[1797977418.945398] [cn40:276920:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45727) failed: Connection timed out
+[1797977418.945410] [cn40:276921:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45727) failed: Connection timed out
+[1797977418.945400] [cn40:276922:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45727) failed: Connection timed out
+[1797977418.945410] [cn40:276923:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45727) failed: Connection timed out
+[1797977418.945400] [cn40:276924:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45727) failed: Connection timed out
+[1797977418.945408] [cn40:276925:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45727) failed: Connection timed out
+[1797977418.945431] [cn40:276926:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45727) failed: Connection timed out
+[1797977418.945408] [cn40:276927:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45727) failed: Connection timed out
+[1797977418.945432] [cn40:276928:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45727) failed: Connection timed out
+[1797977418.945425] [cn40:276929:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45727) failed: Connection timed out
+[1797977418.945425] [cn40:276931:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45727) failed: Connection timed out
+[1797977418.945430] [cn40:276934:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45727) failed: Connection timed out
+[1797977418.945424] [cn40:276936:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45727) failed: Connection timed out
+[1797977418.945425] [cn40:276937:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45727) failed: Connection timed out
+[1797977418.945444] [cn40:276938:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45727) failed: Connection timed out
+[1797977418.945444] [cn40:276939:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45727) failed: Connection timed out
+[1797977418.945437] [cn40:276940:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45727) failed: Connection timed out
+[1797977418.945437] [cn40:276941:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45727) failed: Connection timed out
+[1797977418.945415] [cn40:276942:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45727) failed: Connection timed out
+[1797977418.945415] [cn40:276943:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45727) failed: Connection timed out
+[1797977418.945457] [cn40:276930:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45727) failed: Connection timed out
+[1797977418.945458] [cn40:276932:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45727) failed: Connection timed out
+[1797977418.945438] [cn40:276933:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45727) failed: Connection timed out
+[1797977418.945447] [cn40:276935:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45727) failed: Connection timed out
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+[2026-12-23T00:10:18.980] error: *** STEP 2829831.2 ON cn39 CANCELLED AT 2026-12-23T00:10:18 DUE to SIGNAL Killed ***
+srun: error: cn41: tasks 62-63: Killed
+srun: Terminating StepId=2829831.2
+srun: error: cn40: tasks 31-61: Killed
+srun: error: cn39: tasks 0-30: Killed
+srun: Force Terminated StepId=2829831.2
+--- step: thread=0 personal 1 --mode overlap
+[1797977550.017411] [cn40:277294:0]            sock.c:334  UCX  ERROR   connect(fd=19, dest_addr=10.4.96.39:45203) failed: Connection timed out
+[1797977550.017421] [cn40:277295:0]            sock.c:334  UCX  ERROR   connect(fd=19, dest_addr=10.4.96.39:45203) failed: Connection timed out
+[1797977550.017421] [cn40:277297:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45203) failed: Connection timed out
+[1797977550.017414] [cn40:277298:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45203) failed: Connection timed out
+[1797977550.017426] [cn40:277299:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45203) failed: Connection timed out
+[1797977550.017414] [cn40:277300:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45203) failed: Connection timed out
+[1797977550.017426] [cn40:277301:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45203) failed: Connection timed out
+[1797977550.017412] [cn40:277302:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45203) failed: Connection timed out
+[1797977550.017415] [cn40:277303:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45203) failed: Connection timed out
+[1797977550.017412] [cn40:277304:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45203) failed: Connection timed out
+[1797977550.017415] [cn40:277305:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45203) failed: Connection timed out
+[1797977550.017421] [cn40:277306:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45203) failed: Connection timed out
+[1797977550.017436] [cn40:277307:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45203) failed: Connection timed out
+[1797977550.017421] [cn40:277308:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45203) failed: Connection timed out
+[1797977550.017436] [cn40:277309:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45203) failed: Connection timed out
+[1797977550.017425] [cn40:277310:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45203) failed: Connection timed out
+[1797977550.017425] [cn40:277312:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45203) failed: Connection timed out
+[1797977550.017420] [cn40:277314:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45203) failed: Connection timed out
+[1797977550.017446] [cn40:277315:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45203) failed: Connection timed out
+[1797977550.017421] [cn40:277316:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45203) failed: Connection timed out
+[1797977550.017425] [cn40:277317:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45203) failed: Connection timed out
+[1797977550.017435] [cn40:277318:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45203) failed: Connection timed out
+[1797977550.017410] [cn40:277319:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45203) failed: Connection timed out
+[1797977550.017410] [cn40:277320:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45203) failed: Connection timed out
+[1797977550.017417] [cn40:277321:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45203) failed: Connection timed out
+[1797977550.017417] [cn40:277322:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45203) failed: Connection timed out
+[1797977550.017415] [cn40:277323:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45203) failed: Connection timed out
+[1797977550.017415] [cn40:277324:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45203) failed: Connection timed out
+[1797977550.017453] [cn40:277296:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45203) failed: Connection timed out
+[1797977550.017454] [cn40:277311:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45203) failed: Connection timed out
+[1797977550.017454] [cn40:277313:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:45203) failed: Connection timed out
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+[2026-12-23T00:12:30.049] error: *** STEP 2829831.3 ON cn39 CANCELLED AT 2026-12-23T00:12:30 DUE to SIGNAL Killed ***
+srun: error: cn41: tasks 62-63: Killed
+srun: Terminating StepId=2829831.3
+srun: error: cn40: tasks 31-61: Killed
+srun: error: cn39: tasks 0-30: Killed
+srun: Force Terminated StepId=2829831.3
+--- step: thread=0 personal 1 --mode blocking
+[1797977681.089408] [cn40:277645:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:60931) failed: Connection timed out
+[1797977681.089412] [cn40:277647:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:60931) failed: Connection timed out
+[1797977681.089412] [cn40:277649:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:60931) failed: Connection timed out
+[1797977681.089408] [cn40:277651:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:60931) failed: Connection timed out
+[1797977681.089408] [cn40:277653:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:60931) failed: Connection timed out
+[1797977681.089405] [cn40:277654:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:60931) failed: Connection timed out
+[1797977681.089405] [cn40:277656:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:60931) failed: Connection timed out
+[1797977681.089425] [cn40:277657:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:60931) failed: Connection timed out
+[1797977681.089400] [cn40:277659:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:60931) failed: Connection timed out
+[1797977681.089400] [cn40:277661:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:60931) failed: Connection timed out
+[1797977681.089407] [cn40:277667:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:60931) failed: Connection timed out
+[1797977681.089408] [cn40:277668:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:60931) failed: Connection timed out
+[1797977681.089424] [cn40:277669:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:60931) failed: Connection timed out
+[1797977681.089390] [cn40:277671:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:60931) failed: Connection timed out
+[1797977681.089389] [cn40:277672:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:60931) failed: Connection timed out
+[1797977681.089406] [cn40:277642:0]            sock.c:334  UCX  ERROR   connect(fd=19, dest_addr=10.4.96.39:60931) failed: Connection timed out
+[1797977681.089408] [cn40:277643:0]            sock.c:334  UCX  ERROR   connect(fd=19, dest_addr=10.4.96.39:60931) failed: Connection timed out
+[1797977681.089406] [cn40:277644:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:60931) failed: Connection timed out
+[1797977681.089428] [cn40:277646:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:60931) failed: Connection timed out
+[1797977681.089427] [cn40:277648:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:60931) failed: Connection timed out
+[1797977681.089428] [cn40:277650:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:60931) failed: Connection timed out
+[1797977681.089428] [cn40:277652:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:60931) failed: Connection timed out
+[1797977681.089425] [cn40:277655:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:60931) failed: Connection timed out
+[1797977681.089430] [cn40:277658:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:60931) failed: Connection timed out
+[1797977681.089430] [cn40:277660:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:60931) failed: Connection timed out
+[1797977681.089429] [cn40:277662:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:60931) failed: Connection timed out
+[1797977681.089443] [cn40:277663:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:60931) failed: Connection timed out
+[1797977681.089429] [cn40:277664:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:60931) failed: Connection timed out
+[1797977681.089426] [cn40:277665:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:60931) failed: Connection timed out
+[1797977681.089426] [cn40:277666:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:60931) failed: Connection timed out
+[1797977681.089424] [cn40:277670:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:60931) failed: Connection timed out
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+[2026-12-23T00:14:41.123] error: *** STEP 2829831.4 ON cn39 CANCELLED AT 2026-12-23T00:14:41 DUE to SIGNAL Killed ***
+srun: error: cn41: tasks 62-63: Killed
+srun: Terminating StepId=2829831.4
+srun: error: cn40: tasks 31-61: Killed
+srun: error: cn39: tasks 0-30: Killed
+srun: Force Terminated StepId=2829831.4
+--- step: thread=0 personal 1 --mode comm
+[1797977812.161430] [cn40:278022:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:37147) failed: Connection timed out
+[1797977812.161434] [cn40:278023:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:37147) failed: Connection timed out
+[1797977812.161429] [cn40:278024:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:37147) failed: Connection timed out
+[1797977812.161428] [cn40:278025:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:37147) failed: Connection timed out
+[1797977812.161428] [cn40:278027:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:37147) failed: Connection timed out
+[1797977812.161412] [cn40:278028:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:37147) failed: Connection timed out
+[1797977812.161412] [cn40:278030:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:37147) failed: Connection timed out
+[1797977812.161440] [cn40:278032:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:37147) failed: Connection timed out
+[1797977812.161435] [cn40:278034:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:37147) failed: Connection timed out
+[1797977812.161432] [cn40:278035:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:37147) failed: Connection timed out
+[1797977812.161420] [cn40:278036:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:37147) failed: Connection timed out
+[1797977812.161412] [cn40:278037:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:37147) failed: Connection timed out
+[1797977812.161420] [cn40:278038:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:37147) failed: Connection timed out
+[1797977812.161412] [cn40:278039:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:37147) failed: Connection timed out
+[1797977812.161435] [cn40:278040:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:37147) failed: Connection timed out
+[1797977812.161440] [cn40:278041:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:37147) failed: Connection timed out
+[1797977812.161435] [cn40:278042:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:37147) failed: Connection timed out
+[1797977812.161409] [cn40:278043:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:37147) failed: Connection timed out
+[1797977812.161408] [cn40:278044:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:37147) failed: Connection timed out
+[1797977812.161415] [cn40:278045:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:37147) failed: Connection timed out
+[1797977812.161415] [cn40:278046:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:37147) failed: Connection timed out
+[1797977812.161432] [cn40:278047:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:37147) failed: Connection timed out
+[1797977812.161432] [cn40:278048:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:37147) failed: Connection timed out
+[1797977812.161420] [cn40:278049:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:37147) failed: Connection timed out
+[1797977812.161420] [cn40:278050:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:37147) failed: Connection timed out
+[1797977812.161434] [cn40:278021:0]            sock.c:334  UCX  ERROR   connect(fd=19, dest_addr=10.4.96.39:37147) failed: Connection timed out
+[1797977812.161479] [cn40:278026:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:37147) failed: Connection timed out
+[1797977812.161448] [cn40:278029:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:37147) failed: Connection timed out
+[1797977812.161448] [cn40:278031:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:37147) failed: Connection timed out
+[1797977812.161458] [cn40:278033:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:37147) failed: Connection timed out
+[1797977812.162359] [cn40:278020:0]            sock.c:334  UCX  ERROR   connect(fd=19, dest_addr=10.4.96.39:37147) failed: Connection timed out
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+[2026-12-23T00:16:52.192] error: *** STEP 2829831.5 ON cn39 CANCELLED AT 2026-12-23T00:16:52 DUE to SIGNAL Killed ***
+srun: error: cn41: tasks 62-63: Killed
+srun: Terminating StepId=2829831.5
+srun: error: cn40: tasks 31-61: Killed
+srun: error: cn39: tasks 0-30: Killed
+srun: Force Terminated StepId=2829831.5
+--- step: thread=1 personal 3
+[1797977943.233426] [cn40:278421:0]            sock.c:334  UCX  ERROR   connect(fd=19, dest_addr=10.4.96.39:39697) failed: Connection timed out
+[1797977943.233426] [cn40:278423:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:39697) failed: Connection timed out
+[1797977943.233435] [cn40:278425:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:39697) failed: Connection timed out
+[1797977943.233437] [cn40:278426:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:39697) failed: Connection timed out
+[1797977943.233435] [cn40:278427:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:39697) failed: Connection timed out
+[1797977943.233437] [cn40:278428:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:39697) failed: Connection timed out
+[1797977943.233446] [cn40:278429:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:39697) failed: Connection timed out
+[1797977943.233405] [cn40:278430:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:39697) failed: Connection timed out
+[1797977943.233446] [cn40:278431:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:39697) failed: Connection timed out
+[1797977943.233405] [cn40:278432:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:39697) failed: Connection timed out
+[1797977943.233438] [cn40:278433:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:39697) failed: Connection timed out
+[1797977943.233423] [cn40:278434:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:39697) failed: Connection timed out
+[1797977943.233438] [cn40:278435:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:39697) failed: Connection timed out
+[1797977943.233423] [cn40:278436:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:39697) failed: Connection timed out
+[1797977943.233443] [cn40:278437:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:39697) failed: Connection timed out
+[1797977943.233455] [cn40:278438:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:39697) failed: Connection timed out
+[1797977943.233443] [cn40:278439:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:39697) failed: Connection timed out
+[1797977943.233457] [cn40:278440:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:39697) failed: Connection timed out
+[1797977943.233447] [cn40:278441:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:39697) failed: Connection timed out
+[1797977943.233448] [cn40:278442:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:39697) failed: Connection timed out
+[1797977943.233447] [cn40:278443:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:39697) failed: Connection timed out
+[1797977943.233434] [cn40:278444:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:39697) failed: Connection timed out
+[1797977943.233450] [cn40:278445:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:39697) failed: Connection timed out
+[1797977943.233427] [cn40:278446:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:39697) failed: Connection timed out
+[1797977943.233427] [cn40:278447:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:39697) failed: Connection timed out
+[1797977943.233428] [cn40:278448:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:39697) failed: Connection timed out
+[1797977943.233428] [cn40:278449:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:39697) failed: Connection timed out
+[1797977943.233427] [cn40:278450:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:39697) failed: Connection timed out
+[1797977943.233426] [cn40:278451:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:39697) failed: Connection timed out
+[1797977943.233452] [cn40:278422:0]            sock.c:334  UCX  ERROR   connect(fd=19, dest_addr=10.4.96.39:39697) failed: Connection timed out
+[1797977943.233452] [cn40:278424:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:39697) failed: Connection timed out
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+[2026-12-23T00:19:03.266] error: *** STEP 2829831.6 ON cn39 CANCELLED AT 2026-12-23T00:19:03 DUE to SIGNAL Killed ***
+srun: error: cn41: tasks 62-63: Killed
+srun: Terminating StepId=2829831.6
+srun: error: cn40: tasks 31-61: Killed
+srun: error: cn39: tasks 0-30: Killed
+srun: Force Terminated StepId=2829831.6
+--- step: thread=1 personal 3
+[1797978074.305412] [cn40:278748:0]            sock.c:334  UCX  ERROR   connect(fd=19, dest_addr=10.4.96.39:37137) failed: Connection timed out
+[1797978074.305421] [cn40:278749:0]            sock.c:334  UCX  ERROR   connect(fd=19, dest_addr=10.4.96.39:37137) failed: Connection timed out
+[1797978074.305412] [cn40:278750:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:37137) failed: Connection timed out
+[1797978074.305421] [cn40:278751:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:37137) failed: Connection timed out
+[1797978074.305416] [cn40:278752:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:37137) failed: Connection timed out
+[1797978074.305403] [cn40:278753:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:37137) failed: Connection timed out
+[1797978074.305417] [cn40:278754:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:37137) failed: Connection timed out
+[1797978074.305402] [cn40:278755:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:37137) failed: Connection timed out
+[1797978074.305435] [cn40:278756:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:37137) failed: Connection timed out
+[1797978074.305415] [cn40:278757:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:37137) failed: Connection timed out
+[1797978074.305435] [cn40:278758:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:37137) failed: Connection timed out
+[1797978074.305415] [cn40:278759:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:37137) failed: Connection timed out
+[1797978074.305410] [cn40:278760:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:37137) failed: Connection timed out
+[1797978074.305396] [cn40:278761:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:37137) failed: Connection timed out
+[1797978074.305411] [cn40:278762:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:37137) failed: Connection timed out
+[1797978074.305415] [cn40:278763:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:37137) failed: Connection timed out
+[1797978074.305422] [cn40:278764:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:37137) failed: Connection timed out
+[1797978074.305427] [cn40:278765:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:37137) failed: Connection timed out
+[1797978074.305422] [cn40:278766:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:37137) failed: Connection timed out
+[1797978074.305427] [cn40:278767:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:37137) failed: Connection timed out
+[1797978074.305429] [cn40:278768:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:37137) failed: Connection timed out
+[1797978074.305440] [cn40:278769:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:37137) failed: Connection timed out
+[1797978074.305429] [cn40:278770:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:37137) failed: Connection timed out
+[1797978074.305423] [cn40:278771:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:37137) failed: Connection timed out
+[1797978074.305423] [cn40:278772:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:37137) failed: Connection timed out
+[1797978074.305416] [cn40:278773:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:37137) failed: Connection timed out
+[1797978074.305416] [cn40:278774:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:37137) failed: Connection timed out
+[1797978074.305429] [cn40:278775:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:37137) failed: Connection timed out
+[1797978074.305429] [cn40:278776:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:37137) failed: Connection timed out
+[1797978074.305414] [cn40:278777:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:37137) failed: Connection timed out
+[1797978074.305414] [cn40:278778:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:37137) failed: Connection timed out
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+[2026-12-23T00:21:14.338] error: *** STEP 2829831.7 ON cn39 CANCELLED AT 2026-12-23T00:21:14 DUE to SIGNAL Killed ***
+srun: error: cn41: tasks 62-63: Killed
+srun: Terminating StepId=2829831.7
+srun: error: cn40: tasks 31-61: Killed
+srun: error: cn39: tasks 0-30: Killed
+srun: Force Terminated StepId=2829831.7
+--- step: thread=1 personal 3
+[1797978205.377385] [cn40:279174:0]            sock.c:334  UCX  ERROR   connect(fd=19, dest_addr=10.4.96.39:54701) failed: Connection timed out
+[1797978205.377385] [cn40:279176:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:54701) failed: Connection timed out
+[1797978205.377389] [cn40:279182:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:54701) failed: Connection timed out
+[1797978205.377389] [cn40:279184:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:54701) failed: Connection timed out
+[1797978205.377421] [cn40:279173:0]            sock.c:334  UCX  ERROR   connect(fd=19, dest_addr=10.4.96.39:54701) failed: Connection timed out
+[1797978205.377421] [cn40:279175:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:54701) failed: Connection timed out
+[1797978205.377417] [cn40:279177:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:54701) failed: Connection timed out
+[1797978205.377423] [cn40:279178:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:54701) failed: Connection timed out
+[1797978205.377415] [cn40:279179:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:54701) failed: Connection timed out
+[1797978205.377423] [cn40:279180:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:54701) failed: Connection timed out
+[1797978205.377422] [cn40:279181:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:54701) failed: Connection timed out
+[1797978205.377422] [cn40:279183:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:54701) failed: Connection timed out
+[1797978205.377447] [cn40:279185:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:54701) failed: Connection timed out
+[1797978205.377447] [cn40:279186:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:54701) failed: Connection timed out
+[1797978205.377436] [cn40:279187:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:54701) failed: Connection timed out
+[1797978205.377447] [cn40:279188:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:54701) failed: Connection timed out
+[1797978205.377435] [cn40:279189:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:54701) failed: Connection timed out
+[1797978205.377428] [cn40:279190:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:54701) failed: Connection timed out
+[1797978205.377435] [cn40:279191:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:54701) failed: Connection timed out
+[1797978205.377428] [cn40:279192:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:54701) failed: Connection timed out
+[1797978205.377426] [cn40:279193:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:54701) failed: Connection timed out
+[1797978205.377486] [cn40:279194:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:54701) failed: Connection timed out
+[1797978205.377425] [cn40:279195:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:54701) failed: Connection timed out
+[1797978205.377421] [cn40:279196:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:54701) failed: Connection timed out
+[1797978205.377421] [cn40:279197:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:54701) failed: Connection timed out
+[1797978205.377428] [cn40:279198:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:54701) failed: Connection timed out
+[1797978205.377425] [cn40:279199:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:54701) failed: Connection timed out
+[1797978205.377428] [cn40:279200:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:54701) failed: Connection timed out
+[1797978205.377428] [cn40:279201:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:54701) failed: Connection timed out
+[1797978205.377469] [cn40:279202:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:54701) failed: Connection timed out
+[1797978205.377469] [cn40:279203:0]            sock.c:334  UCX  ERROR   connect(fd=18, dest_addr=10.4.96.39:54701) failed: Connection timed out
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+[2026-12-23T00:23:25.406] error: *** STEP 2829831.8 ON cn39 CANCELLED AT 2026-12-23T00:23:25 DUE to SIGNAL Killed ***
+srun: error: cn41: tasks 62-63: Killed
+srun: Terminating StepId=2829831.8
+srun: error: cn40: tasks 31-61: Killed
+srun: error: cn39: tasks 0-30: Killed
+srun: Force Terminated StepId=2829831.8
+--- step: thread=1 personal 3
+[2026-12-23T00:23:53.017] error: *** JOB 2829831 ON cn39 CANCELLED AT 2026-12-23T00:23:53 DUE TO TIME LIMIT ***
+[2026-12-23T00:23:53.018] error: *** STEP 2829831.9 ON cn39 CANCELLED AT 2026-12-23T00:23:53 DUE TO TIME LIMIT ***

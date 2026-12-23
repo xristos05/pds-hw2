@@ -1,0 +1,329 @@
+job 2829830 (main) on cn[36,41-42]: 64 tasks x 2 cpus, Wed Dec 23 12:03:47 AM EET 2026
+--- step: thread=1 mnist 1
+[1797977160.632307] [cn36:277545:0]            sock.c:334  UCX  ERROR   connect(fd=23, dest_addr=10.4.96.41:36941) failed: Connection timed out
+[1797977160.632296] [cn36:277547:0]            sock.c:334  UCX  ERROR   connect(fd=23, dest_addr=10.4.96.41:36941) failed: Connection timed out
+[1797977160.632310] [cn36:277544:0]            sock.c:334  UCX  ERROR   connect(fd=23, dest_addr=10.4.96.41:36941) failed: Connection timed out
+[1797977160.633287] [cn36:277546:0]            sock.c:334  UCX  ERROR   connect(fd=23, dest_addr=10.4.96.41:36941) failed: Connection timed out
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+[2026-12-23T00:06:00.699] error: *** STEP 2829830.0 ON cn36 CANCELLED AT 2026-12-23T00:06:00 DUE to SIGNAL Killed ***
+srun: error: cn36: tasks 0-3: Killed
+srun: Terminating StepId=2829830.0
+srun: error: cn41: tasks 4-32: Killed
+srun: error: cn42: tasks 33-63: Killed
+srun: Force Terminated StepId=2829830.0
+--- step: thread=1 mnist 2
+[1797977291.704293] [cn36:277880:0]            sock.c:334  UCX  ERROR   connect(fd=23, dest_addr=10.4.96.41:46297) failed: Connection timed out
+[1797977291.704322] [cn36:277881:0]            sock.c:334  UCX  ERROR   connect(fd=23, dest_addr=10.4.96.41:46297) failed: Connection timed out
+[1797977291.704310] [cn36:277883:0]            sock.c:334  UCX  ERROR   connect(fd=23, dest_addr=10.4.96.41:46297) failed: Connection timed out
+[1797977291.705256] [cn36:277882:0]            sock.c:334  UCX  ERROR   connect(fd=23, dest_addr=10.4.96.41:46297) failed: Connection timed out
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+[2026-12-23T00:08:11.721] error: *** STEP 2829830.1 ON cn36 CANCELLED AT 2026-12-23T00:08:11 DUE to SIGNAL Killed ***
+srun: error: cn36: tasks 0-3: Killed
+srun: Terminating StepId=2829830.1
+srun: error: cn41: tasks 4-32: Killed
+srun: error: cn42: tasks 33-63: Killed
+srun: Force Terminated StepId=2829830.1
+--- step: thread=1 mnist 3 -o /scratch/c/ctriaa/knn-mnist.mat
+[1797977422.776304] [cn36:278258:0]            sock.c:334  UCX  ERROR   connect(fd=23, dest_addr=10.4.96.41:54625) failed: Connection timed out
+[1797977422.776324] [cn36:278259:0]            sock.c:334  UCX  ERROR   connect(fd=23, dest_addr=10.4.96.41:54625) failed: Connection timed out
+[1797977422.776909] [cn36:278260:0]            sock.c:334  UCX  ERROR   connect(fd=27, dest_addr=10.4.96.41:54625) failed: Connection timed out
+[1797977422.777297] [cn36:278261:0]            sock.c:334  UCX  ERROR   connect(fd=23, dest_addr=10.4.96.41:54625) failed: Connection timed out
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+[2026-12-23T00:10:22.791] error: *** STEP 2829830.2 ON cn36 CANCELLED AT 2026-12-23T00:10:22 DUE to SIGNAL Killed ***
+srun: error: cn36: tasks 0-3: Killed
+srun: Terminating StepId=2829830.2
+srun: error: cn41: tasks 4-32: Killed
+srun: error: cn42: tasks 33-63: Killed
+srun: Force Terminated StepId=2829830.2
+--- step: thread=1 sift1m 1
+[1797977553.848275] [cn36:278647:0]            sock.c:334  UCX  ERROR   connect(fd=27, dest_addr=10.4.96.41:55253) failed: Connection timed out
+[1797977553.848289] [cn36:278648:0]            sock.c:334  UCX  ERROR   connect(fd=27, dest_addr=10.4.96.41:55253) failed: Connection timed out
+[1797977553.848289] [cn36:278649:0]            sock.c:334  UCX  ERROR   connect(fd=23, dest_addr=10.4.96.41:55253) failed: Connection timed out
+[1797977553.848387] [cn36:278650:0]            sock.c:334  UCX  ERROR   connect(fd=23, dest_addr=10.4.96.41:55253) failed: Connection timed out
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+[2026-12-23T00:12:33.862] error: *** STEP 2829830.3 ON cn36 CANCELLED AT 2026-12-23T00:12:33 DUE to SIGNAL Killed ***
+srun: error: cn36: tasks 0-3: Killed
+srun: Terminating StepId=2829830.3
+srun: error: cn41: tasks 4-32: Killed
+srun: error: cn42: tasks 33-63: Killed
+srun: Force Terminated StepId=2829830.3
+--- step: thread=1 sift1m 2
+[1797977684.920302] [cn36:279041:0]            sock.c:334  UCX  ERROR   connect(fd=27, dest_addr=10.4.96.41:35293) failed: Connection timed out
+[1797977684.920314] [cn36:279043:0]            sock.c:334  UCX  ERROR   connect(fd=23, dest_addr=10.4.96.41:35293) failed: Connection timed out
+[1797977684.920402] [cn36:279040:0]            sock.c:334  UCX  ERROR   connect(fd=23, dest_addr=10.4.96.41:35293) failed: Connection timed out
+[1797977684.921257] [cn36:279042:0]            sock.c:334  UCX  ERROR   connect(fd=23, dest_addr=10.4.96.41:35293) failed: Connection timed out
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+[2026-12-23T00:14:44.935] error: *** STEP 2829830.4 ON cn36 CANCELLED AT 2026-12-23T00:14:44 DUE to SIGNAL Killed ***
+srun: error: cn36: tasks 0-3: Killed
+srun: Terminating StepId=2829830.4
+srun: error: cn41: tasks 4-32: Killed
+srun: error: cn42: tasks 33-63: Killed
+srun: Force Terminated StepId=2829830.4
+--- step: thread=1 sift1m 3 -o /scratch/c/ctriaa/knn-sift1m.mat
+[1797977815.992303] [cn36:279613:0]            sock.c:334  UCX  ERROR   connect(fd=27, dest_addr=10.4.96.41:37625) failed: Connection timed out
+[1797977815.992296] [cn36:279614:0]            sock.c:334  UCX  ERROR   connect(fd=23, dest_addr=10.4.96.41:37625) failed: Connection timed out
+[1797977815.992296] [cn36:279615:0]            sock.c:334  UCX  ERROR   connect(fd=23, dest_addr=10.4.96.41:37625) failed: Connection timed out
+[1797977815.992297] [cn36:279612:0]            sock.c:334  UCX  ERROR   connect(fd=27, dest_addr=10.4.96.41:37625) failed: Connection timed out
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+[2026-12-23T00:16:56.007] error: *** STEP 2829830.5 ON cn36 CANCELLED AT 2026-12-23T00:16:56 DUE to SIGNAL Killed ***
+srun: error: cn36: tasks 0-3: Killed
+srun: Terminating StepId=2829830.5
+srun: error: cn41: tasks 4-32: Killed
+srun: error: cn42: tasks 33-63: Killed
+srun: Force Terminated StepId=2829830.5
+--- step: thread=1 personal 1
+[1797977947.064310] [cn36:280039:0]            sock.c:334  UCX  ERROR   connect(fd=27, dest_addr=10.4.96.41:40759) failed: Connection timed out
+[1797977947.064309] [cn36:280041:0]            sock.c:334  UCX  ERROR   connect(fd=26, dest_addr=10.4.96.41:40759) failed: Connection timed out
+[1797977947.065253] [cn36:280040:0]            sock.c:334  UCX  ERROR   connect(fd=23, dest_addr=10.4.96.41:40759) failed: Connection timed out
+[1797977947.065253] [cn36:280038:0]            sock.c:334  UCX  ERROR   connect(fd=23, dest_addr=10.4.96.41:40759) failed: Connection timed out
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+[2026-12-23T00:19:07.077] error: *** STEP 2829830.6 ON cn36 CANCELLED AT 2026-12-23T00:19:07 DUE to SIGNAL Killed ***
+srun: error: cn36: tasks 0-3: Killed
+srun: Terminating StepId=2829830.6
+srun: error: cn41: tasks 4-32: Killed
+srun: error: cn42: tasks 33-63: Killed
+srun: Force Terminated StepId=2829830.6
+--- step: thread=1 personal 2
+[1797978078.136286] [cn36:280648:0]            sock.c:334  UCX  ERROR   connect(fd=27, dest_addr=10.4.96.41:56361) failed: Connection timed out
+[1797978078.136319] [cn36:280649:0]            sock.c:334  UCX  ERROR   connect(fd=23, dest_addr=10.4.96.41:56361) failed: Connection timed out
+[1797978078.136305] [cn36:280651:0]            sock.c:334  UCX  ERROR   connect(fd=23, dest_addr=10.4.96.41:56361) failed: Connection timed out
+[1797978078.137258] [cn36:280650:0]            sock.c:334  UCX  ERROR   connect(fd=23, dest_addr=10.4.96.41:56361) failed: Connection timed out
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+[2026-12-23T00:21:18.151] error: *** STEP 2829830.7 ON cn36 CANCELLED AT 2026-12-23T00:21:18 DUE to SIGNAL Killed ***
+srun: error: cn36: tasks 0-3: Killed
+srun: Terminating StepId=2829830.7
+srun: error: cn41: tasks 4-32: Killed
+srun: error: cn42: tasks 33-63: Killed
+srun: Force Terminated StepId=2829830.7
+--- step: thread=1 personal 3 -o knn-personal.mat
+[1797978209.208362] [cn36:281004:0]            sock.c:334  UCX  ERROR   connect(fd=23, dest_addr=10.4.96.41:44515) failed: Connection timed out
+[1797978209.208456] [cn36:281006:0]            sock.c:334  UCX  ERROR   connect(fd=23, dest_addr=10.4.96.41:44515) failed: Connection timed out
+[1797978209.209291] [cn36:281005:0]            sock.c:334  UCX  ERROR   connect(fd=23, dest_addr=10.4.96.41:44515) failed: Connection timed out
+[1797978209.209307] [cn36:281003:0]            sock.c:334  UCX  ERROR   connect(fd=23, dest_addr=10.4.96.41:44515) failed: Connection timed out
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+Abort(2141583) on node 0 (rank 0 in comm 0): Fatal error in PMPI_Init_thread: Other MPI error, error stack:
+MPIR_Init_thread(175)........: 
+MPID_Init(597)...............: 
+MPIDI_MVP_mpi_init_hook(293).: 
+MPIDI_UCX_mpi_init_hook(250).: 
+initial_address_exchange(136):  ucx function returned with failed status(ucx_init.c 136 initial_address_exchange Destination is unreachable)
+[2026-12-23T00:23:29.223] error: *** STEP 2829830.8 ON cn36 CANCELLED AT 2026-12-23T00:23:29 DUE to SIGNAL Killed ***
+srun: error: cn36: tasks 0-3: Killed
+srun: Terminating StepId=2829830.8
+srun: error: cn41: tasks 4-32: Killed
+srun: error: cn42: tasks 33-63: Killed
+srun: Force Terminated StepId=2829830.8
+           JobID   NTasks  AllocCPUS    Elapsed     MaxRSS      State 
+---------------- -------- ---------- ---------- ---------- ---------- 
+         2829830                 128   00:19:45               RUNNING 
+   2829830.batch        1          8   00:19:45               RUNNING 
+       2829830.0       64        128   00:02:13        19M CANCELLED+ 
+       2829830.1       64        128   00:02:11        19M CANCELLED+ 
+       2829830.2       64        128   00:02:11        19M CANCELLED+ 
+       2829830.3       64        128   00:02:11        19M CANCELLED+ 
+       2829830.4       64        128   00:02:11        19M CANCELLED+ 
+       2829830.5       64        128   00:02:11        19M CANCELLED+ 
+       2829830.6       64        128   00:02:11        19M CANCELLED+ 
+       2829830.7       64        128   00:02:11        19M CANCELLED+ 
+       2829830.8       64        128   00:02:11        19M CANCELLED+ 
