@@ -1,7 +1,7 @@
 \documentclass[10pt,a4paper]{article}
 \usepackage[margin=1.7cm]{geometry}
 \usepackage[T1]{fontenc}
-\usepackage{lmodern,microtype,graphicx,booktabs,amsmath,enumitem,xcolor}
+\usepackage{lmodern,microtype,graphicx,booktabs,amsmath,float,enumitem,xcolor}
 \usepackage[hidelinks]{hyperref}
 \graphicspath{{../figures/}{figures/}}
 \setlist{nosep,leftmargin=1.2em}
@@ -16,61 +16,67 @@
 \begin{document}
 \maketitle
 
-\section{The kernel, shared by all parts}
-Each process holds a block of points as a row-major $m\times d$ array and, for
-each of its points, a list of the $k=10$ best (squared distance, global index),
-sorted. One block $X$ against another $Y$ is computed in $256\times256$ tiles:
-one BLAS \code{dgemm} gives $-2\,Y^\top X$, the norms $\|x\|^2+\|y\|^2$ are added,
-and a scan inserts any distance that beats the list's last entry. A tile (512\,KB)
-stays in cache between the product and the scan. Ties are broken by index,
-so merging lists is deterministic; a point is excluded from its own list by
-\emph{index}, not by distance 0, since data sets may hold duplicate points.
-For Parts 2 and 3 the scan is two-sided: the same distance also updates the
-list of $y$. All arithmetic is in double precision.
+\section{Kernel}
+The three parts share the same kernel. A process has its block of points in a row-major
+$m\times d$ array, and for each point a sorted list with the $k=10$ best (squared distance,
+global index) pairs so far. Two blocks $X$ and $Y$ are compared in tiles of $256\times256$
+points. For a tile I call \code{dgemm} once to get $-2\,Y^\top X$, add the norms
+$\|x\|^2+\|y\|^2$, and then go over the tile and insert any distance smaller than the last
+one in the list. I use tiles because 512\,KB fits in cache, so the product is still there when
+I scan it.
+
+If two distances are equal, the smaller index wins, so the order in which lists are merged
+doesn't matter. To skip a point's distance to itself I compare indices. Checking for distance 0
+would be wrong when the data has duplicate points. In Parts 2 and 3 each distance is also
+inserted in the list of $y$. Everything is in double precision.
 
 \section{Design}
-Blocks follow the starter's split: rank $r$ holds points
+The points are split as in the starter code. Rank $r$ has points
 $\lfloor nr/p\rfloor\ldots\lfloor n(r{+}1)/p\rfloor-1$, so $m\approx n/p$.
 
-\paragraph{Part 1: a ring, the blocks travel.}
-At step $s=0,\dots,p-1$ process $r$ holds the block of $r+s$. It
-\emph{posts} \code{MPI\_Irecv} of the block of $r+s+1$ from $r+1$ and
-\code{MPI\_Isend} of the current block to $r-1$, \emph{computes} its own points
-against the current block, then \emph{waits}. Sending a buffer while the kernel
-reads it is allowed, as nobody writes it until the send completes. It keeps its
-block $X$, two travelling buffers (one in use, one arriving, alternated with
-$s \bmod 2$) and its own $m$ lists: about $3md\cdot8 + 160m$ bytes.
-Every distance is computed twice, once by each side.
+\paragraph{Part 1.}
+The blocks move around a ring. At step $s=0,\dots,p-1$ process $r$ has the block of process
+$r+s$. It calls \code{MPI\_Irecv} to get block $r+s+1$ from $r+1$ and \code{MPI\_Isend} to
+send the current block to $r-1$, then runs the kernel on its own points and the current block,
+and calls wait at the end of the step. The kernel reads the same buffer that is being sent, but
+this is allowed since nobody writes to it before the send is done. In memory there is the
+process's own block, two buffers for the travelling blocks (they swap roles every step) and $m$
+lists, about $3md\cdot8 + 160m$ bytes in total. Each distance gets computed twice, by the
+owner of $x$ and by the owner of $y$.
 
-\paragraph{Part 2: each distance once, all lists everywhere.}
-The pair of blocks $\{r, r+s\}$ is met by $r$ at step $s$ and by $r+s$ at step
-$p-s$. So the blocks travel only half way: steps $s=0,\dots,S$, $S=\lfloor p/2\rfloor$.
-At step 0 a process computes its own block's pairs once (tiles on and above
-the diagonal); at step $s\ge1$ it computes its block against the block of $r+s$
-and updates the lists of \emph{both}, in its own copy of all $n$ lists. For even
-$p$, at $s=p/2$ processes $r$ and $r+p/2$ hold each other's block: the lower
-one computes its block against the \emph{first} half of the other, the upper
-one the \emph{second} half of its own block against all of the other, so every
-pair is computed once and the work stays balanced. At the end,
-\code{MPI\_Reduce\_scatter} with our own commutative \code{MPI\_Op} (a merge of two
-sorted lists) leaves each process the final lists of its own points. The data
-transfers are hidden as in Part 1; the reduction cannot be, as nothing is left to
-compute. Memory: Part 1's, plus $n$ lists of 160 bytes and the reduction's buffers.
+\paragraph{Part 2.}
+Blocks $r$ and $r+s$ meet two times in the ring of Part 1, at process $r$ in step $s$ and at
+process $r+s$ in step $p-s$. So I stop the ring half way, at step $S=\lfloor p/2\rfloor$. In
+step 0 a process does the pairs inside its own block, using only the tiles on and above the
+diagonal. In the next steps it does its own block against the block of $r+s$ and updates the
+lists of both blocks. For this every process has its own copy of all $n$ lists.
 
-\paragraph{Part 3: each distance once, the answers travel with the data.}
-Same pairs and same split as Part 2, but a block travels as a \emph{packet}: its
-points and the lists of its points, updated by every process it visits. A process
-keeps only its own block and lists and the packets passing through: all of size $m$.
-The points of a packet can be forwarded early, but its lists change while it is
-computed on. To still hide them, at step $s$ a process computes against the
-packet's points into a \emph{fresh} list ($\delta$) while the packet's lists are still
-arriving from $r+1$ (sent at the end of $r+1$'s step $s-1$). After computing it
-waits for them, merges $\delta$ in, and sends them on to $r-1$, or home to their
-owner after step $S$. The lists thus have a whole step to arrive. A packet leaves
-home with empty lists, so the lists coming home hold only what other processes
-found, and merging them with those kept at home counts every pair once.
+If $p$ is even, in step $p/2$ processes $r$ and $r+p/2$ have each other's block and would both
+compute the same pair. I give half of it to each one: the lower rank does its block against the
+first half of the other block, and the upper rank does the second half of its own block against
+the whole other block.
 
-\begin{table}[h]\centering\small
+After the last step I call \code{MPI\_Reduce\_scatter} with my own \code{MPI\_Op}, which merges
+two sorted lists and is commutative. Each process ends up with the final lists of its own
+points. The blocks are sent in the background like in Part 1, but the reduction is not hidden
+because at that point there is no computation left. Compared to Part 1 the extra memory is $n$
+lists of 160 bytes and whatever the reduction needs for buffers.
+
+\paragraph{Part 3.}
+The pairs are the same as in Part 2, but no process has all the lists. A block now travels
+together with the lists of its points (I call this a packet) and each process it passes from
+updates them. A process stores its own block and lists and the packets that are passing, so
+everything has size $m$.
+
+The points can be sent on right away, but the lists can't, because they change during the step.
+What I do is compute into an empty list $\delta$ while the lists of the packet are still coming
+from $r+1$, which sent them at the end of its step $s-1$. When the kernel finishes I wait for
+the lists, merge $\delta$ into them and send them to $r-1$, or to their owner if this was step
+$S$. In this way the lists have a whole step to arrive. A packet starts with empty lists, so
+the owner gets back only what the others found and merges it with its own lists, and no pair is
+counted twice.
+
+\begin{table}[H]\centering\small
 \begin{tabular}{llll}\toprule
  & per step: to $r-1$, from $r+1$ & at the end & keeps (bytes, $m=n/p$)\\\midrule
 Part 1 & $8md$ (points), $p-1$ steps & -- & $3\cdot 8md + 160m$\\
@@ -81,30 +87,31 @@ Part 3 & $8md$ (points) $+\,160m$ (lists), $\lfloor p/2\rfloor$ steps & $160m$ h
 \end{table}
 \vspace{-3mm}
 
-\paragraph{Correctness.} \code{--check} compares every list with a plain double
-loop that shares no code with the kernel; all parts pass for $p=1,\dots,8$, odd
-and even, with $n$ not divisible by $p$, and with ties and duplicate points. The
-merge would silently hide a pair computed twice, so the program also counts the
-distances it computes: $1.00\,n^2$ for Part 1 and $0.506\,n^2$ for Parts 2 and 3
-(the excess is the diagonal tiles). Deliberately broken versions fail the check,
-or show the count rising (computing the $p/2$ pair twice gives $0.59\,n^2$).
+\paragraph{Correctness.} With \code{-{}-check} the program compares all the lists with a simple
+double loop that doesn't use the kernel. All parts pass for $p=1,\dots,8$, also when $n$ is
+not divisible by $p$ and when there are ties and duplicate points. If a pair was computed twice
+the merge would hide it and the check would still pass, so the program also counts how many
+distances it computes. This is $1.00\,n^2$ for Part 1 and $0.506\,n^2$ for Parts 2 and 3. It is
+a bit over 0.5 because of the diagonal tiles. I also ran versions with bugs added on purpose, and
+they either failed the check or had a higher count, e.g.\ $0.59\,n^2$ if the $p/2$ pair is
+computed twice.
 
 \section{Measurements}
-All runs are on \code{rome} (AMD EPYC 7662), one \code{srun} step each; every time
-below is a line of \code{times.csv}, checked against Slurm's records.
-\textbf{Every job spanning more than one node failed inside \code{MPI\_Init}}:
-UCX \emph{``initial\_address\_exchange: Destination is unreachable''}, on different
-node pairs over ten hours (jobs 2829830--2829836, 2829992, 2830040, 2830048; logs
-in the repository). Forcing InfiniBand (\code{UCX\_TLS=rc,sm,self}) showed why:
-UCX on these nodes offers no InfiniBand transport, only TCP and shared memory,
-and TCP connections between nodes time out. Our code is not yet running at that point. We therefore ran
-everything on one node, at \textbf{half the planned size}: 32 processes of 2 cores
-instead of 64, and 64 of 1 core instead of 128. Total: from the start of the
-computation to the last process finishing, without reading the data. All tables
-and figures are made from \code{times.csv} by \code{scripts/plots.py}; the batch
-scripts are in \code{jobs/}.
+I ran everything on \code{rome} (AMD EPYC 7662), one \code{srun} step per run. The times are in
+\code{times.csv} and I checked them against Slurm's records. Total is the time from the start of
+the computation until the last process finishes, without reading the data. The tables and plots
+come from \code{scripts/plots.py} and the batch scripts are in \code{jobs/}.
 
-\begin{table}[h]\centering\small
+I could not run on more than one node. All these jobs failed inside \code{MPI\_Init}, before my
+code starts, with the UCX error ``initial\_address\_exchange: Destination is unreachable''. I
+tried for ten hours and got different pairs of nodes (jobs 2829830--2829832, 2829835, 2829836,
+2829992, 2830040, 2830048; the logs of the first five are in the repository). With
+\code{UCX\_TLS=rc,sm,self}, which forces InfiniBand, I saw that UCX has no InfiniBand transport
+on these nodes, only TCP and shared memory, and TCP between nodes times out. So all the runs are
+on one node with half the size that was asked: 32 processes of 2 cores instead of 64, and 64
+processes of 1 core instead of 128.
+
+\begin{table}[H]\centering\small
 \begin{tabular}{lrrrrr}\toprule
 data ($n$, $d$)~\cite{sift,mnist} & Part 1 (s) & Part 2 (s) & Part 3 (s) & Part 1 / Part 3 & FAISS, 128 cores (s)\\\midrule
 mnist (70k, 784)     & 8.0   & 4.2   & 4.2   & 1.92 & 1.9 \\
@@ -116,7 +123,7 @@ gist1m (1M, 960)     & --    & --    & 882.6 & --   & 381 \\\bottomrule
 \end{table}
 
 \vspace{-4mm}
-\begin{figure}[h]\centering
+\begin{figure}[H]\centering
 \includegraphics[width=0.47\textwidth]{scaling.pdf}\hfill
 \includegraphics[width=0.51\textwidth]{hiding.pdf}
 \caption{Left: personal data set as $p$ grows (2 cores each; dotted: ideal from $p=8$).
@@ -125,7 +132,7 @@ the real run, and the ring alone with no computation.}
 \end{figure}
 
 \vspace{-4mm}
-\begin{table}[h]\centering\small
+\begin{table}[H]\centering\small
 \begin{tabular}{lrrrrrr}\toprule
 configuration & overlap & blocking & compute & comm.\ alone & in MPI (overlap) & hidden\\\midrule
 32 $\times$ 2 cores, thread on  & 49.3 & 46.4 & 45.4 & 0.41 & 0.001 & 100\%\\
@@ -138,68 +145,65 @@ hidden $=1-$(in MPI, overlap)/(comm.\ alone).}
 
 \vspace{-3mm}
 \section{Analysis}
-\paragraph{Each distance once.} Parts 2 and 3 take 0.55--0.58 of Part 1's time, not
-0.5: the two-sided scan does two list updates per distance, and the diagonal
-tiles are computed whole. Part 2's reduction takes 0.3--0.4\,s at $p=16,32$;
-Part 3's lists coming home, 0.07\,s. Parts 2 and 3 are equally fast; Part 3 needs
-far less memory (below).
+\paragraph{Part 1 against Parts 2 and 3.} Parts 2 and 3 take 0.52--0.58 of the time of Part 1
+(Table~2). It is not 0.5 because each distance now has to be checked against two lists, and
+because the diagonal tiles are computed whole. On the personal data set with $p=16$ and 32 the
+reduction of Part 2 takes 0.3--0.4\,s, and returning the lists in Part 3 takes 0.07\,s. This is
+small compared to the total, so the two parts have almost the same time and the real difference
+is in memory.
 
-\paragraph{Scaling.} From $p=8$ to 32 Part 3 runs 95.9, 51.8, 28.0\,s (efficiency 0.86
-against $p=8$). Part 1 looks perfect (0.98), but only because at $p=8$ its processes
-spent 7.4\,s on average waiting in MPI, far more than the whole communication
-takes (under 1\,s at $p=32$); most likely waiting for slower neighbours on a shared
-node, not for data. In all parts the \emph{computing} time per process grows by
-12--22\% more than $1/p$ from $p=8$ to 32, as more of our processes share one node's memory
-bandwidth; we did not isolate this further. What limits speedup as $p$ grows: in
-Part 2 each process still initialises, sends and merges all $n$ lists, a cost
-that does not shrink with $p$; and per step, computing costs $\propto m^2d$ while
-communicating costs $\propto md$, so hiding fails once $m=n/p$ is small. Here a
-step computes for about 1.4\,s and communicates for about 13\,ms, so we are about
-two orders of magnitude from that limit.
+\paragraph{Scaling.} Part 3 takes 95.9, 51.8 and 28.0\,s for $p=8$, 16 and 32, so the efficiency
+at 32 is 0.86 relative to $p=8$. For Part 1 it is 0.98, but the $p=8$ run was slow: its processes
+waited 7.4\,s on average in MPI, when all the communication takes under 1\,s at $p=32$. They were
+probably waiting for slower processes, since the node was shared. The computing time per process
+at $p=32$ is 12--22\% more than what $1/p$ scaling from $p=8$ gives, in all parts. I think this is
+the memory bandwidth, because more processes run on the same node, but I didn't test it
+separately.
 
-\paragraph{Hiding communication, and the progress thread.} Communication is small
-here (0.4\,s of 45\,s). With the progress thread, MVAPICH moves our messages while we
-compute: 0.001\,s left in MPI, all of it hidden. Without it, almost nothing is hidden:
-large messages progress only when we call MPI, i.e.\ in the final wait. Yet the thread
-\emph{costs} more than it saves: while it moves messages, our computing slows from
-44.5\,s to 49.2\,s (the overlapping runs), so the run with the thread (49.3\,s) is the
-slowest of all. The
-fastest by far is 64 processes of 1 core (26.2\,s): the spare core does much better
-as one more process than as a progress thread.
+For larger $p$, Part 2 has the problem that every process initialises, sends and merges $n$ lists
+no matter how many processes there are. For all parts, a step costs $\propto m^2d$ to compute and
+$\propto md$ to communicate, so if $m=n/p$ gets too small the computation is not long enough to
+hide the communication. I am far from this, with about 1.4\,s of computing and 13\,ms of
+communication per step.
 
-\paragraph{How we know the overlap works.} The program times, per process, the time
-spent \emph{inside} MPI (posting and waiting) apart from computing. In Part 1 we
-compare it with a run that only communicates (Table~3). In Parts 2 and 3, with the
-thread on, every run spends under 5\,ms in MPI apart from the final step that
-cannot be hidden (the reduction, or the lists coming home): the ring transfers,
-including Part 3's travelling lists, are hidden entirely. The final step costs
-2.2\,s on sift1m in Part 2 (a reduction over all $n$ lists) and 0.23\,s in Part 3.
+\paragraph{Progress thread.} All the communication is about 0.4\,s out of 45\,s. With the
+thread on, only 0.001\,s is spent in MPI, so it is all hidden. With the thread off and 32
+processes nothing is hidden, because large messages only move when the program is inside an MPI
+call, and here that is the wait at the end of the step. But the run with the thread is also the
+slowest one (49.3\,s), since the computing time goes from 44.5 to 49.2\,s when the thread is on.
+It is better to use the second core for another process: 64 processes of 1 core take 26.2\,s.
 
-\paragraph{Variation.} Part 3 on the personal set, six runs: 27.95--28.43\,s
-(std 0.18\,s, 0.6\%). The variation is small because each job had its 64 cores on
-one node; across nodes we would expect more.
+\paragraph{How I measured the overlap.} The program times the MPI calls (posting and waiting)
+separately from the kernel, in every process. For Part 1 I also did a run with only the
+communication, to compare (Table~3). For Parts 2 and 3 with the thread on, the time in MPI is
+under 5\,ms in every run if I don't count the last step (the reduction, or returning the lists),
+so the ring is hidden, and so are the lists that travel in Part 3. The last step on sift1m takes
+2.2\,s in Part 2 and 0.23\,s in Part 3.
 
-\paragraph{Memory} (peak of the largest process before the output; Slurm's
-MaxRSS agrees within 5\%). sift1m: Part 1 132\,MB, Part 2 290\,MB, Part 3 154\,MB;
-personal: 57, 141, 70\,MB; gist1m Part 3: 753\,MB. Part 2's extra is the $n$ lists
-(160\,MB for $n=10^6$) and the reduction's buffers, held by every process; Part 3
-holds only blocks and lists of size $m$.
+\paragraph{Variation.} Six runs of Part 3 on the personal data set took from 27.95 to 28.43\,s
+(std 0.18\,s, 0.6\%). All 64 cores were on the same node, and with more nodes I would expect
+bigger differences.
 
-\paragraph{FAISS.} On sift1m we match it (163\,s on 64 cores against 171\,s on 128);
-on gist1m we are 2.3$\times$ slower (883\,s against 381\,s). FAISS~\cite{faiss} computes in single
-precision, which doubles BLAS throughput, and used twice the cores; with $d=960$ the
-matrix product is almost all of the time. The next step would be single precision,
-recomputing the chosen distances in double.
+\paragraph{Memory.} I report the peak memory of the largest process before the output. Slurm's
+MaxRSS is within 5\% of it. For Parts 1, 2 and 3 it is 132, 290 and 154\,MB on sift1m, and 57, 141
+and 70\,MB on the personal data set. Part 3 on gist1m needs 753\,MB. Part 2 needs more because
+every process has all $n$ lists (160\,MB for $n=10^6$) and the reduction buffers.
+
+\paragraph{FAISS.} On sift1m I get 163\,s with 64 cores and FAISS 171\,s with 128. On gist1m I am
+2.3$\times$ slower, 883\,s against 381\,s. FAISS~\cite{faiss} uses single precision, where BLAS is
+two times faster, and it had two times the cores. With $d=960$ nearly all the time is the matrix
+product, so I can't make up for that elsewhere. I would try single precision next, and compute
+only the final distances again in double.
 
 \section{AI assistance}
-I used Claude (Anthropic) throughout; the whole dialog is in \code{ai/}. It drafted
-the kernel, the three parts, the reference check, the batch and plotting scripts.
-It got several things wrong that had to be caught: Ubuntu's MPICH package started
-$p$ separate 1-process programs, so its first ``all tests passed'' was false (we
-switched to Open MPI and made the program refuse a mismatched launcher); its names
-\code{I} and \code{K} clashed with \code{complex.h} and \code{cblas.h}; the test target
-did not fail on a failed check; a script was not executable; it miscounted the
-expected runs; and it found no fix for the multi-node failure.
+I used Claude (Anthropic) throughout, and the whole dialog is in \code{ai/}. It drafted the
+kernel, the three parts, the reference check, and the batch and plotting scripts, and it also
+helped with the writing of this report. It got several things wrong that had to be caught. Ubuntu's
+MPICH package started $p$ separate 1-process programs, so its first ``all tests passed'' was
+false. The fix was to switch to Open MPI and make the program refuse a mismatched launcher. Its
+variable names \code{I} and \code{K} clashed with \code{complex.h} and \code{cblas.h}, the test
+target did not fail when a check failed, one script was not executable, and it miscounted the
+expected runs. It also found no fix for the multi-node failure.
 
 \vspace{-2mm}
 \begin{thebibliography}{9}\small\setlength{\itemsep}{0pt}
